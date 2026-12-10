@@ -10,9 +10,9 @@
 | Data processed | Personal/non-personal | Client personal data |
 | Data location | Country/region | eu-west-3 (Paris) |
 | Criticality | Critical/important/non-critical | Critical |
-| Exit strategy | Documented? | Yes — migration plan v1 |
+| Exit strategy | Documented? | Yes: migration plan v1 |
 | Subcontractors | Chain | AWS -> [subprocessor] |
-| Audit rights | Contract clause | Yes — Art.30 DORA |
+| Audit rights | Contract clause | Yes: Art.30 DORA |
 | Last review | Date | 2026-12-10 |
 
 **DORA Art.28-30 requirements**: The register must be maintained, updated, and available to supervisors on request. Critical providers require enhanced due diligence and documented exit strategies.

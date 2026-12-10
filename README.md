@@ -3,7 +3,7 @@
 🇬🇧 English Version (Scroll down for 🇫🇷 French Version)
 
 ## Business Problem
-A NIS2 "essential entity" (financial sector) needs to migrate workloads to AWS. Before migration, a landing zone must be established with guardrails that satisfy NIS2, DORA, GDPR, and ISO 27001 Annex A controls — without slowing down delivery.
+A NIS2 "essential entity" (financial sector) needs to migrate workloads to AWS. Before migration, a landing zone must be established with guardrails that satisfy NIS2, DORA, GDPR, and ISO 27001 Annex A controls; without slowing down delivery.
 
 ## Key Features
 - **Compliance-Embedded Infrastructure:** Terraform code that implements a secure AWS landing zone (S3, CloudTrail, IAM, GuardDuty).
