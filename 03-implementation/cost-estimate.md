@@ -12,3 +12,4 @@
 ## Cost Optimization Notes
 - **S3 Lifecycle Policies:** In production, logs older than 90 days should be moved to S3 Glacier Instant Retrieval to reduce storage costs by up to 68%.
 - **GuardDuty:** Cost scales with the volume of CloudTrail events and VPC Flow Logs processed. The baseline estimate assumes a small environment.
+

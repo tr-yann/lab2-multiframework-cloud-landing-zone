@@ -6,7 +6,7 @@
 A NIS2 "essential entity" (financial sector) needs to migrate workloads to AWS. Before migration, a landing zone must be established with guardrails that satisfy NIS2, DORA, GDPR, and ISO 27001 Annex A controls; without slowing down delivery.
 
 ## Key Features
-- **Compliance-Embedded Infrastructure:** Terraform code that implements a secure AWS landing zone (S3, CloudTrail, IAM, GuardDuty).
+- **Compliance-Embedded Infrastructure:** Terraform code that put in places a secure AWS landing zone (S3, CloudTrail, IAM, GuardDuty).
 - **Guardrails as Code:** AWS Config rules that automatically detect public buckets, unencrypted storage, and missing logging.
 - **Governance Templates:** Includes a Data Protection Impact Assessment (DPIA) template and a DORA ICT Third-Party Register.
 - **Cost Visibility:** Detailed monthly cost estimate for the baseline environment.
@@ -14,7 +14,7 @@ A NIS2 "essential entity" (financial sector) needs to migrate workloads to AWS. 
 ## Repository Structure
 - `01-context/`: Business problem and scope.
 - `02-architecture/`: Architecture Decision Records (ADRs).
-- `03-implementation/`: Terraform modules and cost estimates.
+- `03-put in placeation/`: Terraform modules and cost estimates.
 - `04-operations/`: Runbook for guardrail exceptions.
 - `05-governance/`: DPIA and DORA registers.
 
@@ -39,8 +39,9 @@ Une "entité essentielle" au sens de NIS2 (secteur financier) doit migrer ses ch
 ## Structure du Répertoire
 - `01-context/` : Problème métier et périmètre.
 - `02-architecture/` : Décisions d'Architecture (ADR).
-- `03-implementation/` : Modules Terraform et estimations de coûts.
+- `03-put in placeation/` : Modules Terraform et estimations de coûts.
 - `04-operations/` : Runbook pour les exceptions de garde-fous.
 - `05-governance/` : Modèles AIPD et registres DORA.
 
 </details>
+

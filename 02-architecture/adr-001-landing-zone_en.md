@@ -50,3 +50,4 @@ Need a cloud foundation satisfying NIS2, DORA, GDPR, and ISO 27001 before worklo
 - **Single Account:** No blast radius containment, fails NIS2/DORA segregation requirements.
 - **Manual Console Setup:** Not reproducible, not auditable.
 - **AWS Control Tower:** Viable, but less transparent for a portfolio lab; chose custom Terraform to demonstrate hands-on IaC skills.
+

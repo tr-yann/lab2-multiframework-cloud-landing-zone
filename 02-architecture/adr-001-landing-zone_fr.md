@@ -50,3 +50,4 @@ Besoin d'une fondation cloud satisfaisant NIS2, DORA, le RGPD et l'ISO 27001 ava
 - **Compte Unique :** Aucun confinement du rayon d'impact, échoue aux exigences de ségrégation NIS2/DORA.
 - **Configuration Manuelle :** Non reproductible, non auditable.
 - **AWS Control Tower :** Viables, mais moins transparent pour un lab de portfolio ; choix de Terraform personnalisé pour démontrer des compétences pratiques en IaC.
+

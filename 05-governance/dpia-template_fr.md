@@ -24,3 +24,4 @@
 - **Techniques** : Chiffrement, contrôle d'accès, journalisation.
 - **Organisationnelles** : Revue annuelle de l'AIPD, validation par le DPO.
 - **Mapping des frameworks** : RGPD Art.32, ISO 27001 A.8.24, NIS2 Art.21(2)(h).
+

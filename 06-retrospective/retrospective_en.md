@@ -16,4 +16,5 @@
 - The Terraform backend is currently local. In production, it must be migrated to an S3 backend with DynamoDB locking to prevent state corruption.
 
 ## Next Steps
-- Proceed to **Lab 3: Detection & Response Pipeline** to implement the SecOps and incident reporting capabilities required by NIS2 and DORA.
+- Proceed to **Lab 3: Detection & Response Pipeline** to put in place the SecOps and incident reporting capabilities required by NIS2 and DORA.
+
