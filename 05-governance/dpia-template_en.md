@@ -1,4 +1,4 @@
-[🇫🇷 Lire en Français](dpia-template_fr.md) | 🇬🇧 English Version
+﻿[🇫🇷 Lire en Français](dpia-template_fr.md) | 🇬🇧 English Version
 
 # Data Protection Impact Assessment (DPIA) Template
 

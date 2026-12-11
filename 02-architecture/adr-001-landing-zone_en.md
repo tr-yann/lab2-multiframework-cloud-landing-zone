@@ -1,4 +1,4 @@
-[🇫🇷 Lire en Français](adr-001-landing-zone_fr.md) | 🇬🇧 English Version
+﻿[🇫🇷 Lire en Français](adr-001-landing-zone_fr.md) | 🇬🇧 English Version
 
 # ADR-001: Landing Zone Architecture
 

@@ -1,4 +1,4 @@
-[🇬🇧 Read in English](context_en.md) | 🇫🇷 Version Française
+﻿[🇬🇧 Read in English](context_en.md) | 🇫🇷 Version Française
 
 # Contexte : Zone de Transit Cloud (Landing Zone) Intégrée
 

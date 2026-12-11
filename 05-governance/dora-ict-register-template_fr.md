@@ -1,4 +1,4 @@
-[🇬🇧 Read in English](dora-ict-register-template_en.md) | 🇫🇷 Version Française
+﻿[🇬🇧 Read in English](dora-ict-register-template_en.md) | 🇫🇷 Version Française
 
 # Registre des Tiers TIC (DORA)
 

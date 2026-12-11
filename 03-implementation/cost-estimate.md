@@ -1,4 +1,4 @@
-# Cost Estimate: Cloud Landing Zone Baseline
+﻿# Cost Estimate: Cloud Landing Zone Baseline
 
 ## Monthly Estimate (eu-west-3 / Paris)
 

@@ -1,4 +1,4 @@
-[🇬🇧 Read in English](dpia-template_en.md) | 🇫🇷 Version Française
+﻿[🇬🇧 Read in English](dpia-template_en.md) | 🇫🇷 Version Française
 
 # Modèle d'Analyse d'Impact relative à la Protection des Données (AIPD)
 
