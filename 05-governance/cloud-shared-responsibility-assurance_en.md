@@ -1,4 +1,4 @@
-﻿[🇫🇷 Lire en Français](cloud-shared-responsibility-assurance_fr.md) | 🇬🇧 English Version
+﻿[Lire en Français](cloud-shared-responsibility-assurance_fr.md) | English Version
 
 # Cloud Shared Responsibility & Customer Assurance
 
@@ -25,3 +25,4 @@
 ## 4. EU Data Residency
 - Confirm region and sub-processors; document transfer mechanisms and local laws.
 - For public/regulated customers, assess local qualification requirements (BSI C5, SecNumCloud, ACN).
+

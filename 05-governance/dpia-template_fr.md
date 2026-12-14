@@ -1,4 +1,4 @@
-﻿[🇬🇧 Read in English](dpia-template_en.md) | 🇫🇷 Version Française
+﻿[Read in English](dpia-template_en.md) | Version Française
 
 # Modèle d'Analyse d'Impact relative à la Protection des Données (AIPD)
 
@@ -24,4 +24,5 @@
 - **Techniques** : Chiffrement, contrôle d'accès, journalisation.
 - **Organisationnelles** : Revue annuelle de l'AIPD, validation par le DPO.
 - **Mapping des frameworks** : RGPD Art.32, ISO 27001 A.8.24, NIS2 Art.21(2)(h).
+
 

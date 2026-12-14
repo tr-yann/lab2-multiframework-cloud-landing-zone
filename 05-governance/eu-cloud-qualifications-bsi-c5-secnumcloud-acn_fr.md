@@ -1,4 +1,4 @@
-﻿[🇬🇧 Read in English](eu-cloud-qualifications-bsi-c5-secnumcloud-acn_en.md) | 🇫🇷 Version Française
+﻿[Read in English](eu-cloud-qualifications-bsi-c5-secnumcloud-acn_en.md) | Version Française
 
 # Qualifications Cloud UE : BSI C5, SecNumCloud, ACN
 
@@ -20,3 +20,4 @@
 - Aligner les contrôles sur ISO 27001 et SOC 2.
 - Documenter localisation, sous-traitants, stratégie de sortie et réversibilité.
 - Préparer dossiers de preuves et feuille de route ; ne pas revendiquer une certification sans attestation officielle.
+

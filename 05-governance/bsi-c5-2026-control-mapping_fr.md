@@ -1,4 +1,4 @@
-﻿[🇬🇧 Read in English](bsi-c5-2026-control-mapping_en.md) | 🇫🇷 Version Française
+﻿[Read in English](bsi-c5-2026-control-mapping_en.md) | Version Française
 
 # Correspondance BSI C5:2026
 
@@ -30,3 +30,4 @@ Le Cloud Computing Compliance Criteria Catalogue (C5) est le référentiel allem
 - Aligner les contrôles sur les preuves ISO 27001 et SOC 2.
 - Documenter l'isolation multi-locataire et la souveraineté.
 - Valider avec un auditeur C5.
+

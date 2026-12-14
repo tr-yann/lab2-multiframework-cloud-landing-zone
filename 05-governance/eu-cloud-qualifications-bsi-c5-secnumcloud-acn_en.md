@@ -1,4 +1,4 @@
-﻿[🇫🇷 Lire en Français](eu-cloud-qualifications-bsi-c5-secnumcloud-acn_fr.md) | 🇬🇧 English Version
+﻿[Lire en Français](eu-cloud-qualifications-bsi-c5-secnumcloud-acn_fr.md) | English Version
 
 # EU Cloud Qualifications: BSI C5, SecNumCloud, ACN
 
@@ -20,3 +20,4 @@
 - Map controls to ISO 27001 and SOC 2.
 - Document data location, sub-processors, exit strategy and reversibility.
 - Prepare evidence packs and qualification roadmap; do not claim certification without official attestation.
+

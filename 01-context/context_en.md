@@ -1,4 +1,4 @@
-﻿[🇫🇷 Lire en Français](context_fr.md) | 🇬🇧 English Version
+﻿[Lire en Français](context_fr.md) | English Version
 
 # Context: Compliance-Embedded Cloud Landing Zone
 
@@ -21,4 +21,5 @@ A NIS2 "essential entity" in the financial sector needs to migrate workloads to 
 ## Scope
 - In scope: AWS Organizations baseline, S3 log archive, CloudTrail, GuardDuty, IAM password policy.
 - Out of scope: Actual application workloads, on-premise networking (VPN/DirectConnect), physical datacenter security.
+
 

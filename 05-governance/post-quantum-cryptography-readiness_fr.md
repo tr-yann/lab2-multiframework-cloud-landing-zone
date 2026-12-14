@@ -1,4 +1,4 @@
-﻿[🇬🇧 Read in English](post-quantum-cryptography-readiness_en.md) | 🇫🇷 Version Française
+﻿[Read in English](post-quantum-cryptography-readiness_en.md) | Version Française
 
 # Préparation à la Cryptographie Post-Quantique
 
@@ -23,3 +23,4 @@ Les données à longue durée de vie et les clés de signature de code sont expo
 - Documenter les durées de vie des certificats et clés.
 - Ajouter des exigences d'agilité cryptographique aux questionnaires fournisseurs.
 - Consigner les responsables et dates de migration.
+

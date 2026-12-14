@@ -1,4 +1,4 @@
-﻿[🇫🇷 Lire en Français](bsi-c5-2026-control-mapping_fr.md) | 🇬🇧 English Version
+﻿[Lire en Français](bsi-c5-2026-control-mapping_fr.md) | English Version
 
 # BSI C5:2026 Control Mapping
 
@@ -30,3 +30,4 @@ The Cloud Computing Compliance Criteria Catalogue (C5) is the German BSI baselin
 - Map controls to ISO 27001 and SOC 2 evidence.
 - Prepare tenant isolation and sovereignty documentation.
 - Validate with a C5 auditor.
+

@@ -1,4 +1,4 @@
-﻿[🇬🇧 Read in English](context_en.md) | 🇫🇷 Version Française
+﻿[Read in English](context_en.md) | Version Française
 
 # Contexte : Zone de Transit Cloud (Landing Zone) Intégrée
 
@@ -21,4 +21,5 @@ Une "entité essentielle" au sens de NIS2 (secteur financier) doit migrer ses ch
 ## Périmètre
 - **Inclus** : Base d'AWS Organizations, archive des logs S3, CloudTrail, GuardDuty, politique de mot de passe IAM.
 - **Exclus** : Charges de travail applicatives réelles, réseau sur site (VPN/DirectConnect), sécurité physique du datacenter.
+
 

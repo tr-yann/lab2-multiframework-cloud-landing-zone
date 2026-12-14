@@ -1,4 +1,4 @@
-﻿[🇫🇷 Lire en Français](post-quantum-cryptography-readiness_fr.md) | 🇬🇧 English Version
+﻿[Lire en Français](post-quantum-cryptography-readiness_fr.md) | English Version
 
 # Post-Quantum Cryptography Readiness
 
@@ -23,3 +23,4 @@ Long-lived data and code-signing keys are exposed to "harvest now, decrypt later
 - Document certificate and key lifetimes.
 - Add crypto-agility requirements to vendor questionnaires.
 - Record migration owners and target dates.
+

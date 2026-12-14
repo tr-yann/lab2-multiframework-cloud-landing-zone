@@ -1,6 +1,6 @@
 ﻿# Lab 2: Multi Framework Baseline Cloud Landing Zone
 
-🇬🇧 English Version (Scroll down for 🇫🇷 French Version)
+English Version (Scroll down for French Version)
 
 ## Business Problem
 A NIS2 "essential entity" (financial sector) needs to migrate workloads to AWS. Before migration, a landing zone must be established with guardrails that satisfy NIS2, DORA, GDPR, and ISO 27001 Annex A controls; without slowing down delivery.
@@ -21,7 +21,7 @@ A NIS2 "essential entity" (financial sector) needs to migrate workloads to AWS. 
 ---
 
 <details>
-<summary><b>🇫🇷 Cliquez ici pour lire la version française</b></summary>
+<summary><b>Cliquez ici pour lire la version française</b></summary>
 
 <br>
 
@@ -46,8 +46,9 @@ Une "entité essentielle" au sens de NIS2 (secteur financier) doit migrer ses ch
 </details>
 
 
-*Note (EN): Added cloud shared responsibility, customer assurance and EU cloud qualification mappings (BSI C5, SecNumCloud, ACN).*
-*Note (FR) : Ajout de la responsabilité partagée cloud, de l’assurance client et des correspondances qualifications UE (BSI C5, SecNumCloud, ACN).*
+
+
+
 
 
 

@@ -1,4 +1,4 @@
-﻿[🇫🇷 Lire en Français](dpia-template_fr.md) | 🇬🇧 English Version
+﻿[Lire en Français](dpia-template_fr.md) | English Version
 
 # Data Protection Impact Assessment (DPIA) Template
 
@@ -24,4 +24,5 @@
 - **Technical**: Encryption, access control, logging.
 - **Organizational**: DPIA review annually, DPO sign-off.
 - **Framework mapping**: GDPR Art.32, ISO 27001 A.8.24, NIS2 Art.21(2)(h).
+
 

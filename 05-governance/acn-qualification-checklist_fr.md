@@ -1,4 +1,4 @@
-﻿[🇬🇧 Read in English](acn-qualification-checklist_en.md) | 🇫🇷 Version Française
+﻿[Read in English](acn-qualification-checklist_en.md) | Version Française
 
 # Checklist Qualification Cloud ACN (Italie)
 
@@ -17,3 +17,4 @@ La qualification ACN est le régime obligatoire italien pour les services cloud 
 
 ## Réutilisation des preuves
 Les preuves ISO 27001, SOC 2 et BSI C5 peuvent être réutilisées lorsque les exigences se recoupent, mais les exigences spécifiques ACN et le processus de qualification doivent être traités séparément.
+

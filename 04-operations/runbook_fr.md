@@ -1,4 +1,4 @@
-﻿[🇬🇧 Read in English](runbook_en.md) | 🇫🇷 Version Française
+﻿[Read in English](runbook_en.md) | Version Française
 
 # Runbook Opérationnel : Opérations de la Landing Zone
 
@@ -9,5 +9,6 @@ cd 03-implementation
 terraform init
 terraform plan -out=plan.out
 terraform apply plan.out
+
 
 

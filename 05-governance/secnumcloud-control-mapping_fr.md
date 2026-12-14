@@ -1,4 +1,4 @@
-﻿[🇬🇧 Read in English](secnumcloud-control-mapping_en.md) | 🇫🇷 Version Française
+﻿[Read in English](secnumcloud-control-mapping_en.md) | Version Française
 
 # Correspondance SecNumCloud 3.2 (ANSSI)
 
@@ -30,3 +30,4 @@ SecNumCloud est la qualification ANSSI pour les services cloud de confiance. La 
 - Produire les preuves chiffrement, IAM, journalisation et réponse aux incidents.
 - Fournir le plan de réversibilité et de sortie.
 - Valider avec un auditeur qualifié et les exigences ANSSI.
+

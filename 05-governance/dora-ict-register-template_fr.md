@@ -1,4 +1,4 @@
-﻿[🇬🇧 Read in English](dora-ict-register-template_en.md) | 🇫🇷 Version Française
+﻿[Read in English](dora-ict-register-template_en.md) | Version Française
 
 # Registre des Tiers TIC (DORA)
 
@@ -16,4 +16,5 @@
 | Dernière revue | Date | 2026-12-10 |
 
 **Exigences des Art.28-30 de DORA** : Le registre doit être maintenu, mis à jour et mis à la disposition des autorités de supervision sur demande. Les fournisseurs critiques nécessitent une diligence raisonnable renforcée et des stratégies de sortie documentées.
+
 

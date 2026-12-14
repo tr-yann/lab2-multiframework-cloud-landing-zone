@@ -1,4 +1,4 @@
-﻿[🇬🇧 Read in English](retrospective_en.md) | 🇫🇷 Version Française
+﻿[Read in English](retrospective_en.md) | Version Française
 
 # Retour d'Expérience : Lab 2
 
@@ -17,4 +17,5 @@
 
 ## Prochaines Étapes
 - Passer au **Lab 3 : Pipeline de Détection et de Réponse** pour implémenter les capacités SecOps et de déclaration d'incidents requises par NIS2 et DORA.
+
 

@@ -1,4 +1,4 @@
-﻿[🇬🇧 Read in English](cloud-shared-responsibility-assurance_en.md) | 🇫🇷 Version Française
+﻿[Read in English](cloud-shared-responsibility-assurance_en.md) | Version Française
 
 # Responsabilité Partagée Cloud et Assurance Client
 
@@ -25,3 +25,4 @@
 ## 4. Résidence des données UE
 - Confirmer région et sous-traitants ; documenter mécanismes de transfert et lois locales.
 - Pour clients publics/régulés, évaluer qualifications locales (BSI C5, SecNumCloud, ACN).
+

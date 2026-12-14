@@ -1,4 +1,4 @@
-﻿[🇫🇷 Lire en Français](dora-ict-register-template_fr.md) | 🇬🇧 English Version
+﻿[Lire en Français](dora-ict-register-template_fr.md) | English Version
 
 # DORA ICT Third-Party Register
 
@@ -16,4 +16,5 @@
 | Last review | Date | 2026-12-10 |
 
 **DORA Art.28-30 requirements**: The register must be maintained, updated, and available to supervisors on request. Critical providers require enhanced due diligence and documented exit strategies.
+
 

@@ -1,4 +1,4 @@
-﻿[🇫🇷 Lire en Français](retrospective_fr.md) | 🇬🇧 English Version
+﻿[Lire en Français](retrospective_fr.md) | English Version
 
 # Retrospective: Lab 2
 
@@ -17,4 +17,5 @@
 
 ## Next Steps
 - Proceed to **Lab 3: Detection & Response Pipeline** to put in place the SecOps and incident reporting capabilities required by NIS2 and DORA.
+
 
