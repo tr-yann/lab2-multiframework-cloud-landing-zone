@@ -14,7 +14,7 @@ A NIS2 "essential entity" (financial sector) needs to migrate workloads to AWS. 
 ## Repository Structure
 - `01-context/`: Business problem and scope.
 - `02-architecture/`: Architecture Decision Records (ADRs).
-- `03-put in placeation/`: Terraform modules and cost estimates.
+- `03-implementation/`: Terraform modules and cost estimates.
 - `04-operations/`: Runbook for guardrail exceptions.
 - `05-governance/`: DPIA and DORA registers.
 
@@ -39,7 +39,7 @@ Une "entité essentielle" au sens de NIS2 (secteur financier) doit migrer ses ch
 ## Structure du Répertoire
 - `01-context/` : Problème métier et périmètre.
 - `02-architecture/` : Décisions d'Architecture (ADR).
-- `03-put in placeation/` : Modules Terraform et estimations de coûts.
+- `03-implementation/` : Modules Terraform et estimations de coûts.
 - `04-operations/` : Runbook pour les exceptions de garde-fous.
 - `05-governance/` : Modèles AIPD et registres DORA.
 
@@ -48,3 +48,4 @@ Une "entité essentielle" au sens de NIS2 (secteur financier) doit migrer ses ch
 
 *Note (EN): Added cloud shared responsibility, customer assurance and EU cloud qualification mappings (BSI C5, SecNumCloud, ACN).*
 *Note (FR) : Ajout de la responsabilité partagée cloud, de l’assurance client et des correspondances qualifications UE (BSI C5, SecNumCloud, ACN).*
+
