@@ -45,3 +45,6 @@ Une "entité essentielle" au sens de NIS2 (secteur financier) doit migrer ses ch
 
 </details>
 
+
+*Note (EN): Added cloud shared responsibility, customer assurance and EU cloud qualification mappings (BSI C5, SecNumCloud, ACN).*
+*Note (FR) : Ajout de la responsabilité partagée cloud, de l’assurance client et des correspondances qualifications UE (BSI C5, SecNumCloud, ACN).*
