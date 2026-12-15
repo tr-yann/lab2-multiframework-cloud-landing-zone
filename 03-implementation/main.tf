@@ -78,6 +78,14 @@ resource "aws_s3_bucket_policy" "allow_cloudtrail" {
         Principal = { Service = "cloudtrail.amazonaws.com" }
         Action    = "s3:GetBucketAcl"
         Resource  = aws_s3_bucket.log_archive.arn
+        Condition = {
+          StringEquals = {
+            "aws:SourceAccount" = data.aws_caller_identity.current.account_id
+          }
+          ArnLike = {
+            "aws:SourceArn" = "arn:aws:cloudtrail:${data.aws_region.current.name}:${data.aws_caller_identity.current.account_id}:trail/lab2-org-trail"
+          }
+        }
       },
       {
         Sid       = "AWSCloudTrailWrite"
