@@ -41,6 +41,16 @@ jobs:
                   list(yaml.safe_load_all(stream))
               print(f"valid YAML: {path}")
           PY
+      - name: Validate Terraform configuration
+        uses: hashicorp/setup-terraform@v3
+        with:
+          terraform_version: "1.9.8"
+      - name: Terraform format check
+        run: terraform -chdir=03-implementation fmt -check -recursive
+      - name: Terraform init and validate
+        run: |
+          terraform -chdir=03-implementation init -backend=false -input=false
+          terraform -chdir=03-implementation validate
       - name: Run tests when present
         run: |
           if find . -type f -path "*/test*.py" -not -path "*/.venv/*" | grep -q .; then
