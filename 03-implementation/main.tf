@@ -91,7 +91,7 @@ resource "aws_s3_bucket_policy" "allow_cloudtrail" {
             "aws:SourceAccount" = data.aws_caller_identity.current.account_id
           }
           ArnLike = {
-            "aws:SourceArn" = "arn:aws:cloudtrail:${data.aws_region.current.name}:${data.aws_caller_identity.current.account_id}:trail/*"
+            "aws:SourceArn" = "arn:aws:cloudtrail:${data.aws_region.current.name}:${data.aws_caller_identity.current.account_id}:trail/lab2-org-trail"
           }
         }
       }
@@ -130,12 +130,12 @@ resource "aws_guardduty_detector" "main" {
 # ISO 27001 A.8.5 (Secure authentication)
 # -----------------------------------------------------------------------------
 resource "aws_iam_account_password_policy" "strict" {
-  minimum_password_length        = 14
-  require_uppercase_characters   = true
-  require_lowercase_characters   = true
-  require_numbers                = true
-  require_symbols                = true
-  max_password_age               = 90
+  # Prefer long passphrases; do not force periodic rotation absent compromise.
+  minimum_password_length        = 15
+  require_uppercase_characters   = false
+  require_lowercase_characters   = false
+  require_numbers                = false
+  require_symbols                = false
   password_reuse_prevention      = 24
   allow_users_to_change_password = true
 }
