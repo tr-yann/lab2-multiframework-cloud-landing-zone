@@ -20,7 +20,8 @@ A NIS2 "essential entity" (financial sector) needs to migrate workloads to AWS. 
 
 ## Additional language resource / Ressource linguistique complémentaire
 
-- [Cost estimate (FR) / Estimation des coûts (FR)](03-implementation/cost-estimate_fr.md)
+- [Cost estimate (EN)](03-implementation/cost-estimate.md)
+- [Estimation des coûts (FR)](03-implementation/cost-estimate_fr.md)
 
 
 ---
