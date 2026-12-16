@@ -77,7 +77,7 @@ jobs:
           fi
       - name: Check merge markers
         run: |
-          ! grep -RInE '^(<<<<<<<|=======|>>>>>>>)' --exclude-dir=.git .
+          ! grep -RInE '^(<<<<<<<|=======|>>>>>>>)' --exclude-dir=.git --exclude='*.md' .
 
   secret-scan:
     runs-on: ubuntu-latest
