@@ -19,3 +19,11 @@ AI-assisted scanning increases the importance of exposure inventory and remediat
 Vérifier le moindre privilège, les rôles inter-comptes, les protections des stockages, le chiffrement, la journalisation, les alertes sur les changements de privilèges et la suppression des sauvegardes. Intégrer les contrôles Terraform et policy-as-code à la CI, conserver les plans et preuves de revue, définir les RTO/RPO et tester une restauration isolée.
 
 Une validation statique ne prouve pas un déploiement réel. Pour tout test en environnement cloud, consigner le compte, la région, la date et les permissions utilisées.
+
+## Cloud acceptance evidence | EN / FR
+
+### English
+For each control, retain the Terraform plan, policy-test result, reviewed change, account/region context and evidence timestamp. A live acceptance record must identify the test identity and permissions, observed cloud state, log evidence and rollback result. Test restore in an isolated account; a successful plan or static validation does not prove recoverability.
+
+### Français
+Pour chaque contrôle, conserver le plan Terraform, le résultat des tests de politiques, la modification revue, le contexte compte/région et l'horodatage. Une recette en environnement réel doit préciser l'identité de test, ses permissions, l'état cloud observé, les journaux et le résultat du retour arrière. Tester la restauration dans un compte isolé ; un plan réussi ou une validation statique ne prouve pas la capacité de reprise.
