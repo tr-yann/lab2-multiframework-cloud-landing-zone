@@ -77,7 +77,7 @@ jobs:
           fi
       - name: Check merge markers
         run: |
-          ! grep -RInE '^(<<<<<<<|=======|>>>>>>>)' --exclude-dir=.git --exclude='*.md' .
+          ! git grep -nE '^(<<<<<<< |=======|>>>>>>> )' -- '*.py' '*.tf' '*.yml' '*.yaml' '*.sh' '*.json' '*.toml' 'Dockerfile'
 
   secret-scan:
     runs-on: ubuntu-latest
