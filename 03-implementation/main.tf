@@ -12,13 +12,25 @@ provider "aws" {
   region = "eu-west-3" # Paris — Data residency for GDPR/NIS2
 }
 
+data "aws_caller_identity" "current" {}
+
+data "aws_region" "current" {}
+
 # -----------------------------------------------------------------------------
 # 1. Centralized Logging (S3)
 # DORA Art.10 (record keeping) & ISO 27001 A.8.15
 # -----------------------------------------------------------------------------
 resource "aws_s3_bucket" "log_archive" {
-  bucket        = "lab2-central-logs-archive"
-  force_destroy = true # For lab purposes only. In prod, set to false!
+  # Account and region suffix prevents collisions in the globally unique S3 namespace.
+  bucket        = "lab2-central-logs-${data.aws_caller_identity.current.account_id}-${replace(data.aws_region.current.name, "-", "")}"
+  force_destroy = false
+}
+
+resource "aws_s3_bucket_versioning" "log_archive" {
+  bucket = aws_s3_bucket.log_archive.id
+  versioning_configuration {
+    status = "Enabled"
+  }
 }
 
 # Enforce Encryption (ISO 27001 A.8.24, GDPR Art.32)
@@ -66,6 +78,14 @@ resource "aws_s3_bucket_policy" "allow_cloudtrail" {
         Principal = { Service = "cloudtrail.amazonaws.com" }
         Action    = "s3:GetBucketAcl"
         Resource  = aws_s3_bucket.log_archive.arn
+        Condition = {
+          StringEquals = {
+            "aws:SourceAccount" = data.aws_caller_identity.current.account_id
+          }
+          ArnLike = {
+            "aws:SourceArn" = "arn:aws:cloudtrail:${data.aws_region.current.name}:${data.aws_caller_identity.current.account_id}:trail/lab2-org-trail"
+          }
+        }
       },
       {
         Sid       = "AWSCloudTrailWrite"
@@ -74,7 +94,13 @@ resource "aws_s3_bucket_policy" "allow_cloudtrail" {
         Action    = "s3:PutObject"
         Resource  = "${aws_s3_bucket.log_archive.arn}/*"
         Condition = {
-          StringEquals = { "s3:x-amz-acl" = "bucket-owner-full-control" }
+          StringEquals = {
+            "s3:x-amz-acl"      = "bucket-owner-full-control"
+            "aws:SourceAccount" = data.aws_caller_identity.current.account_id
+          }
+          ArnLike = {
+            "aws:SourceArn" = "arn:aws:cloudtrail:${data.aws_region.current.name}:${data.aws_caller_identity.current.account_id}:trail/lab2-org-trail"
+          }
         }
       }
     ]
@@ -112,12 +138,12 @@ resource "aws_guardduty_detector" "main" {
 # ISO 27001 A.8.5 (Secure authentication)
 # -----------------------------------------------------------------------------
 resource "aws_iam_account_password_policy" "strict" {
-  minimum_password_length        = 14
-  require_uppercase_characters   = true
-  require_lowercase_characters   = true
-  require_numbers                = true
-  require_symbols                = true
-  max_password_age               = 90
+  # Prefer long passphrases; do not force periodic rotation absent compromise.
+  minimum_password_length        = 15
+  require_uppercase_characters   = false
+  require_lowercase_characters   = false
+  require_numbers                = false
+  require_symbols                = false
   password_reuse_prevention      = 24
   allow_users_to_change_password = true
 }

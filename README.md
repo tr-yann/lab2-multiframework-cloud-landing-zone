@@ -18,6 +18,12 @@ A NIS2 "essential entity" (financial sector) needs to migrate workloads to AWS. 
 - `04-operations/`: Runbook for guardrail exceptions.
 - `05-governance/`: DPIA and DORA registers.
 
+## Additional language resource / Ressource linguistique complémentaire
+
+- [Cost estimate (EN)](03-implementation/cost-estimate.md)
+- [Estimation des coûts (FR)](03-implementation/cost-estimate_fr.md)
+
+
 ---
 
 <details>
@@ -45,10 +51,6 @@ Une "entité essentielle" au sens de NIS2 (secteur financier) doit migrer ses ch
 
 </details>
 
+## AI-enabled threat and resilience assurance / Assurance des menaces et de la résilience
 
-
-
-
-
-
-
+- [AI-enabled threat and resilience assurance (EN/FR)](docs/AI_ENABLED_THREAT_RESILIENCE_EN_FR.md)
