@@ -3,13 +3,13 @@
 # Correspondance SecNumCloud 3.2 (ANSSI)
 
 ## Périmètre
-SecNumCloud est la qualification ANSSI pour les services cloud de confiance. La version 3.2 comporte 37 exigences couvrant l'architecture de sécurité, les procédures opérationnelles, la vérification du personnel, l'intégrité de la chaîne d'approvisionnement et la gouvernance d'entreprise. Elle est conçue pour les fournisseurs souverains de l'UE et exclut en pratique les hyperscalers non européens.
+SecNumCloud est un référentiel de qualification de l'ANSSI applicable aux offres de services cloud. Ses exigences portent notamment sur l'architecture de sécurité, les procédures opérationnelles, les garanties relatives au personnel, l'intégrité de la chaîne d'approvisionnement, la gouvernance et les protections liées à la souveraineté. La qualification doit être évaluée au regard de la version applicable du référentiel et de l'offre de service concernée. Il ne faut pas déduire l'éligibilité ou l'inéligibilité du seul fait de la nationalité ou du siège du fournisseur. Il convient d'examiner sa structure juridique, son contrôle effectif, son exposition juridictionnelle, le périmètre du service et les preuves exigées par l'ANSSI.
 
-## Domaines d'exigences clés
-- Souveraineté des données et localisation du siège du fournisseur dans l'UE.
+## Principaux domaines d'exigences
+- Localisation des données, souveraineté et juridictions applicables.
 - Chiffrement, gestion des clés et réversibilité des données.
-- Vérification des administrateurs, postes dédiés et contraintes de localisation.
-- Gestion des incidents, continuité et tests d'intrusion réguliers.
+- Accès des administrateurs, garanties relatives au personnel et contraintes de localisation opérationnelle.
+- Gestion des incidents, continuité et tests de sécurité.
 - Intégrité de la chaîne d'approvisionnement et contrôle des sous-traitants.
 
 ## Correspondance avec la Landing Zone Lab 2
@@ -24,10 +24,11 @@ SecNumCloud est la qualification ANSSI pour les services cloud de confiance. La 
 | Sauvegarde et réversibilité | Versioning, cycle de vie, procédure d'export | Politique de sauvegarde, test de restauration, plan de sortie |
 | Chaîne d'approvisionnement | Inventaire des sous-traitants, clauses de sécurité | Registre fournisseurs, clauses contractuelles |
 
-## Checklist de préparation
-- Confirmer l'actionnariat et la gouvernance dans l'UE.
-- Documenter la localisation, les sous-traitants et les transferts.
-- Produire les preuves chiffrement, IAM, journalisation et réponse aux incidents.
+## Checklist de préparation à la qualification
+- Évaluer l'actionnariat, la structure juridique, le contrôle effectif et l'exposition juridictionnelle du fournisseur au regard des exigences ANSSI applicables.
+- Documenter la localisation, les sous-traitants et les mécanismes de transfert.
+- Produire les preuves relatives au chiffrement, à l'IAM, à la journalisation et à la réponse aux incidents.
 - Fournir le plan de réversibilité et de sortie.
-- Valider avec un auditeur qualifié et les exigences ANSSI.
+- Valider la correspondance avec un auditeur qualifié et les exigences ANSSI applicables.
 
+*Cette correspondance constitue une aide à la préparation et non une évaluation de conformité SecNumCloud ni une preuve de qualification. La présence d'un contrôle dans la conception de la landing zone ne démontre pas que le service cloud lui-même est qualifié.*
