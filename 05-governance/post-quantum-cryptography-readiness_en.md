@@ -25,18 +25,22 @@ Long-lived data and code-signing keys are exposed to "harvest now, decrypt later
 - Record migration owners and target dates.
 
 
-## Interim cryptographic risk measures following the December 2026 ANSSI notice
+## December 2026 ANSSI update and elliptic-curve transition
 
-ANSSI has reiterated the need to accelerate the transition to post-quantum cryptography. As a precaution during the transition, it also recommends increasing the parameter sizes of elliptic-curve and RSA-based mechanisms where this can be implemented faster than the post-quantum migration. Treat this as a temporary risk-reduction measure, not as a substitute for post-quantum migration.
+ANSSI's 4 December 2026 notice reiterates that recent theoretical cryptanalysis results do not create an immediate practical break of deployed cryptography. It nevertheless calls for accelerated post-quantum migration, hybridisation, crypto-agility and the use of the highest appropriate security parameter sets. ANSSI's stated objective is to migrate sensitive systems to post-quantum cryptography by the end of 2030 and to avoid deploying products without PQC after that date.
+
+Elliptic-curve cryptography (ECC), including conventional key-establishment and signature mechanisms, is not post-quantum cryptography. Increasing a conventional ECC key or curve parameter does not make it quantum-resistant. ECC may remain as the classical component of a hybrid mechanism during transition, but it must not be labelled as the post-quantum component.
 
 For this landing-zone programme:
 
-- Inventory RSA and elliptic-curve use across TLS, VPN, PKI, signing, key exchange, certificates, HSMs and managed cloud services.
-- Identify protocol versions, algorithm suites, key or parameter sizes, certificate lifetimes, cryptographic dependencies and data-retention periods.
-- Prioritise long-lived confidential data, trust anchors, firmware and software-signing systems, and systems with long replacement cycles.
-- Ask suppliers for supported post-quantum and hybrid migration roadmaps, interoperability constraints and tested upgrade paths.
-- Where the responsible cryptographic authority and product support permit, assess a temporary increase in RSA and elliptic-curve parameter sizes. Record the chosen parameters and rationale against current ANSSI guidance; do not invent local key-size thresholds.
-- Define milestones, owners, dependencies, testing, rollback and retirement dates for legacy algorithms.
-- Reassess the plan when ANSSI publishes updated technical guides.
+- Inventory elliptic-curve use first, including ECDH/ECDHE, ECDSA, X25519, Ed25519, TLS, VPN, PKI, certificates, code and firmware signing, HSMs and managed cloud services.
+- Record algorithms, protocol versions, parameter sets, certificate and key lifetimes, dependencies, data-retention periods, system owners and supplier dependencies.
+- Identify long-lived confidential data, trust anchors, firmware and software-signing systems, and systems with long replacement cycles.
+- Prioritise migration of sensitive use cases to standardised post-quantum mechanisms, using hybrid key establishment and/or hybrid signatures where supported and appropriate.
+- Preserve the conventional ECC mechanism only as the classical component of a properly designed hybrid construction; do not describe larger ECC parameters as PQC.
+- Select the highest appropriate security parameter sets for the chosen standardised mechanisms, following current ANSSI guidance and product support. Do not invent local key-size thresholds or modify standardised algorithm parameters.
+- Require supplier roadmaps, interoperability evidence, implementation assurance, upgrade paths and crypto-agility.
+- Define milestones, owners, dependencies, testing, rollback and retirement dates for legacy mechanisms. Include qualification and procurement milestones relevant to the organisation.
+- Reassess the plan as ANSSI updates its technical guidance.
 
-A larger RSA or elliptic-curve parameter does not make the underlying mechanism post-quantum secure. Maintain separate controls for the interim uplift and the eventual migration. Validate compatibility, performance, protocol support and certification constraints before production changes.
+Validate compatibility, performance, protocol support, implementation security and certification constraints before production changes. Treat the 2030 objective as a transition-planning deadline, not as evidence that every product or use case can be migrated without engineering work.
