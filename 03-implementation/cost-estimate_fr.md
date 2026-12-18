@@ -11,7 +11,7 @@
 
 ## Notes d'optimisation des coûts
 
-- **Règles de cycle de vie S3 :** En production, les journaux de plus de 90 jours peuvent être transférés vers S3 Glacier Instant Retrieval afin de réduire les coûts de stockage, sous réserve des exigences de conservation, de consultation et de restauration.
+- **Règles de cycle de vie S3 :** En production, les journaux de plus de 90 jours peuvent être transférés vers S3 Glacier Instant Retrieval, sous réserve des exigences de conservation, de consultation et de restauration. Vérifier les tarifs de la classe de stockage et les frais liés à la durée minimale de stockage avant d'activer cette transition.
 - **GuardDuty :** Le coût varie selon le volume d'événements CloudTrail et de journaux VPC Flow Logs analysés. Cette estimation de référence suppose un environnement de petite taille.
 
 ## Hypothèses et limites
