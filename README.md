@@ -26,6 +26,8 @@ A NIS2 "essential entity" (financial sector) needs to migrate workloads to AWS. 
 
 - [Cost estimate (EN)](03-implementation/cost-estimate.md)
 - [Estimation des coûts (FR)](03-implementation/cost-estimate_fr.md)
+- [Post-quantum cryptography readiness (EN)](05-governance/post-quantum-cryptography-readiness_en.md)
+- [Préparation à la cryptographie post-quantique (FR)](05-governance/post-quantum-cryptography-readiness_fr.md)
 
 
 ---
