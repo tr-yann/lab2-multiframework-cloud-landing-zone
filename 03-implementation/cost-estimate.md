@@ -10,6 +10,10 @@
 | **Total** | | **~$9.50 / month** |
 
 ## Cost Optimization Notes
-- **S3 Lifecycle Policies:** In production, logs older than 90 days should be moved to S3 Glacier Instant Retrieval to reduce storage costs by up to 68%.
+- **S3 Lifecycle Policies:** In production, logs older than 90 days may be transitioned to S3 Glacier Instant Retrieval, subject to retention, access and restoration requirements. Confirm the applicable storage-class pricing and minimum-duration charges before enabling the transition.
 - **GuardDuty:** Cost scales with the volume of CloudTrail events and VPC Flow Logs processed. The baseline estimate assumes a small environment.
+
+## Assumptions and limitations
+
+This is an indicative estimate, not an AWS quotation. Actual costs depend on data volume, requests, regions, enabled features, retention, data transfer and current pricing. Verify the estimate in AWS Pricing Calculator before making a budget decision.
 
