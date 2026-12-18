@@ -25,18 +25,22 @@ Les données à longue durée de vie et les clés de signature de code sont expo
 - Consigner les responsables et dates de migration.
 
 
-## Mesures transitoires de réduction du risque cryptographique à la suite de l'avis ANSSI de décembre 2026
+## Mise à jour ANSSI de décembre 2026 et transition des courbes elliptiques
 
-L'ANSSI réitère la nécessité d'accélérer la transition vers la cryptographie post-quantique. Par précaution pendant cette transition, elle recommande également d'augmenter la taille des paramètres des mécanismes reposant sur les courbes elliptiques et RSA lorsque cette mesure peut être mise en œuvre plus rapidement que la migration post-quantique. Il s'agit d'une mesure temporaire de réduction du risque, et non d'un substitut à la migration post-quantique.
+Dans son avis du 4 décembre 2026, l'ANSSI rappelle que les résultats théoriques récents en cryptanalyse ne constituent pas une compromission pratique immédiate de la cryptographie déployée. Elle appelle néanmoins à accélérer la migration post-quantique, à recourir à l'hybridation, à développer l'agilité cryptographique et à choisir les jeux de paramètres offrant le niveau de sécurité approprié le plus élevé. L'objectif annoncé par l'ANSSI est de migrer les systèmes sensibles vers la cryptographie post-quantique d'ici fin 2030 et d'éviter, après cette date, le déploiement de produits dépourvus de PQC.
+
+La cryptographie conventionnelle à courbes elliptiques (ECC), notamment les mécanismes classiques d'établissement de clés et de signature, n'est pas une cryptographie post-quantique. Augmenter la taille d'une clé ECC ou les paramètres d'une courbe ne la rend pas résistante à l'informatique quantique. L'ECC peut rester le composant classique d'un mécanisme hybride pendant la transition, mais ne doit pas être présentée comme son composant post-quantique.
 
 Pour le programme de landing zone :
 
-- Inventorier les usages de RSA et des courbes elliptiques dans TLS, les VPN, la PKI, les signatures, les échanges de clés, les certificats, les HSM et les services cloud managés.
-- Identifier les versions de protocoles, les suites algorithmiques, les tailles de clés ou paramètres, les durées de vie des certificats, les dépendances cryptographiques et les durées de conservation des données.
-- Prioriser les données confidentielles à longue durée de vie, les ancres de confiance, les systèmes de signature de micrologiciels et de logiciels, ainsi que les systèmes dont le remplacement est long.
-- Demander aux fournisseurs leurs feuilles de route de migration post-quantique et hybride, les contraintes d'interopérabilité et les procédures de mise à niveau testées.
-- Lorsque l'autorité cryptographique compétente et le support produit le permettent, évaluer une augmentation temporaire de la taille des paramètres RSA et des courbes elliptiques. Consigner les paramètres retenus et leur justification au regard des recommandations ANSSI en vigueur ; ne pas inventer de seuils locaux de taille de clé.
-- Définir les jalons, responsables, dépendances, tests, procédures de retour arrière et dates de retrait des algorithmes historiques.
-- Réexaminer le plan lorsque l'ANSSI publie des guides techniques actualisés.
+- Inventorier en priorité les usages des courbes elliptiques, notamment ECDH/ECDHE, ECDSA, X25519, Ed25519, TLS, VPN, PKI, certificats, signatures de code et de micrologiciels, HSM et services cloud managés.
+- Consigner les algorithmes, versions de protocoles, jeux de paramètres, durées de vie des certificats et clés, dépendances, durées de conservation des données, responsables des systèmes et dépendances fournisseurs.
+- Identifier les données confidentielles à longue durée de vie, les ancres de confiance, les systèmes de signature de micrologiciels et de logiciels, ainsi que les systèmes dont le remplacement est long.
+- Prioriser la migration des usages sensibles vers des mécanismes post-quantiques standardisés, en recourant à l'établissement de clés hybride et/ou à des signatures hybrides lorsque cela est pris en charge et approprié.
+- Conserver le mécanisme ECC conventionnel uniquement comme composant classique d'une construction hybride correctement conçue ; ne pas présenter des paramètres ECC plus élevés comme de la PQC.
+- Sélectionner les jeux de paramètres offrant le niveau de sécurité approprié le plus élevé pour les mécanismes standardisés retenus, conformément aux recommandations ANSSI en vigueur et au support des produits. Ne pas inventer de seuils locaux de taille de clé ni modifier les paramètres des algorithmes standardisés.
+- Exiger des fournisseurs des feuilles de route, des preuves d'interopérabilité, des éléments d'assurance sur les implémentations, des procédures de mise à niveau et de l'agilité cryptographique.
+- Définir les jalons, responsables, dépendances, tests, procédures de retour arrière et dates de retrait des mécanismes historiques. Intégrer les échéances de qualification et d'achat pertinentes pour l'organisation.
+- Réexaminer le plan lorsque l'ANSSI actualise ses recommandations techniques.
 
-Une taille de paramètre RSA ou de courbe elliptique plus élevée ne rend pas le mécanisme sous-jacent résistant à l'informatique quantique. Maintenir des contrôles distincts pour le renforcement transitoire et la migration définitive. Valider la compatibilité, les performances, le support des protocoles et les contraintes de certification avant toute modification en production.
+Avant toute modification en production, valider la compatibilité, les performances, le support des protocoles, la sécurité des implémentations et les contraintes de certification. Considérer l'objectif de 2030 comme une échéance de planification de la transition, et non comme la preuve que chaque produit ou usage peut être migré sans travaux d'ingénierie.
