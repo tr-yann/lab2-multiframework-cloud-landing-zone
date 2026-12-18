@@ -1,5 +1,9 @@
 ﻿# Lab 2: Multi Framework Baseline Cloud Landing Zone
 
+[English](#english-version) | [Français](#french-version)
+
+<a id="english-version"></a>
+
 English Version (Scroll down for French Version)
 
 ## Business Problem
@@ -31,6 +35,7 @@ A NIS2 "essential entity" (financial sector) needs to migrate workloads to AWS. 
 
 <br>
 
+<a id="french-version"></a>
 # Lab 2 : Zone de Transit Cloud (Landing Zone) Multi Frameworks
 
 ## Le Problème Métier
