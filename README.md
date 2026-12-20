@@ -61,3 +61,8 @@ Une "entité essentielle" au sens de NIS2 (secteur financier) doit migrer ses ch
 ## Advanced threat and resilience assurance / Assurance des menaces et de la résilience
 
 - [Advanced threat and resilience assurance (EN/FR)](docs/ADVANCED_THREAT_AND_RESILIENCE_ASSURANCE_EN_FR.md)
+
+## Governance and leadership resources
+
+- [Cloud platform governance (EN)](05-governance/cloud-platform-governance_en.md)
+- [Cloud platform governance (FR)](05-governance/cloud-platform-governance_fr.md)
