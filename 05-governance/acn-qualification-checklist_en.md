@@ -3,7 +3,7 @@
 # ACN Cloud Qualification Checklist (Italy)
 
 ## Scope
-ACN qualification is Italy's mandatory regime for cloud services used by public administrations. It defines qualification levels and requires evidence of security, continuity, incident response and service monitoring. Level 4 includes detailed security requirements and approval/monitoring flows agreed with the administration.
+Under Italy's ACN Cloud Regulation (Directorate Decree 21007/2024, in force since 1 August 2024), private-provider cloud services intended for public administrations are qualified at QC1-QC4 according to the applicable data/service classification and requirements. Do not confuse these service qualification levels with the separate adequacy levels for infrastructure and publicly operated services. Confirm the current regulation, catalogue entry and required level for the specific service; the checklist below is a preparation aid, not a qualification determination.
 
 ## Checklist
 - Identify the required ACN level for the public-administration service.
