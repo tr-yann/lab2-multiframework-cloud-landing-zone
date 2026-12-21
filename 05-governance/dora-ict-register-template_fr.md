@@ -1,6 +1,6 @@
 [Read in English](dora-ict-register-template_en.md) | Version Française
 
-# Registre d'informations DORA — Accords avec des prestataires tiers TIC
+# Registre d'informations DORA - Accords avec des prestataires tiers TIC
 
 Cette structure constitue un exemple de registre d'informations pour l'entité financière. Il doit couvrir les accords contractuels relatifs à l'utilisation de services TIC conformément à DORA et aux normes techniques applicables. Ne limitez pas le registre aux fournisseurs qui soutiennent des fonctions critiques ou importantes.
 
@@ -12,7 +12,7 @@ Cette structure constitue un exemple de registre d'informations pour l'entité f
 | Référence du contrat | Identifiant interne du contrat | AWS-2026-001 |
 | Service TIC | Description et type de service | Hébergement d'infrastructure cloud |
 | Bénéficiaire / fonction métier | Fonction ou ligne métier utilisant le service | Plateforme de banque numérique |
-| Fonction critique ou importante | Indiquer si le service soutient une fonction critique ou importante et justifier | Oui — traitement des paiements clients |
+| Fonction critique ou importante | Indiquer si le service soutient une fonction critique ou importante et justifier | Oui - traitement des paiements clients |
 | Localisations du service | Lieux de stockage et de traitement des données, y compris les accès de support pertinents | eu-west-3 ; lieux de support à confirmer |
 | Chaîne de sous-traitance | Sous-traitants TIC pertinents et chaîne de service | Prestataire et sous-traitants importants |
 | Catégories de données | Données personnelles, financières, confidentielles et autres | Données personnelles et transactions clients |
