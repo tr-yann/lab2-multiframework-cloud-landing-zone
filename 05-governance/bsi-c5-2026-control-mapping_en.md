@@ -3,7 +3,7 @@
 # BSI C5:2026 Control Mapping
 
 ## Scope
-The Cloud Computing Compliance Criteria Catalogue (C5) is the German BSI baseline for secure cloud services. C5:2026 replaces C5:2020, sharpens multi-tenancy and sovereignty criteria, and introduces subcriteria. It is intended for professional cloud providers, auditors and customers.
+The Cloud Computing Compliance Criteria Catalogue (C5) is the German BSI baseline for secure cloud services. C5:2026 is the latest substantive revision of the catalogue and supersedes C5:2020. Its criteria apply to assurance engagements with specified dates or periods beginning on or after 1 June 2027; earlier adoption is permitted. Until then, confirm which edition is applicable to the assurance period. The catalogue is intended for cloud providers, auditors and customers.
 
 ## Key Domains
 - IAM and access management.
