@@ -1,6 +1,6 @@
 [Lire en Français](dora-ict-register-template_fr.md) | English Version
 
-# DORA Register of Information — ICT Third-Party Arrangements
+# DORA Register of Information - ICT Third-Party Arrangements
 
 This is a sample structure for the financial entity's Register of Information. It should cover contractual arrangements for the use of ICT services in accordance with DORA and the applicable technical standards. Do not limit the register to providers supporting critical or important functions.
 
@@ -12,7 +12,7 @@ This is a sample structure for the financial entity's Register of Information. I
 | Contract reference | Internal contract ID | AWS-2026-001 |
 | ICT service | Service description and type | Cloud infrastructure hosting |
 | Service recipient / business function | Function or business line using the service | Digital banking platform |
-| Critical or important function | Whether the service supports a critical or important function, with rationale | Yes — customer payment processing |
+| Critical or important function | Whether the service supports a critical or important function, with rationale | Yes - customer payment processing |
 | Service locations | Data storage and processing locations, including relevant support access | eu-west-3; support locations to be confirmed |
 | Subcontracting chain | Relevant ICT subcontractors and service chain | Provider and material subcontractors |
 | Data categories | Personal, financial, confidential and other data categories | Customer personal and transaction data |
@@ -25,7 +25,7 @@ This is a sample structure for the financial entity's Register of Information. I
 
 ## Governance Notes
 - DORA Article 28 requires financial entities to maintain and update a Register of Information covering contractual arrangements on the use of ICT services.
-- DORA Articles 28–30 address third-party risk, assessment, contractual arrangements, access and audit rights, subcontracting and exit-related requirements. Map each requirement to the relevant contract and evidence; do not cite Article 30 as a generic audit-rights clause without checking the actual provision.
+- DORA Articles 28-30 address third-party risk, assessment, contractual arrangements, access and audit rights, subcontracting and exit-related requirements. Map each requirement to the relevant contract and evidence; do not cite Article 30 as a generic audit-rights clause without checking the actual provision.
 - Identify which services support critical or important functions and apply the corresponding assessment, contractual and exit requirements.
 - Assess concentration risk, substitutability, subcontracting chains, data locations and the ability to maintain services during provider failure or exit.
 - The register is a governance record, not proof that the provider or arrangement is compliant. Validate entries against signed contracts, service schedules and current technical standards.
