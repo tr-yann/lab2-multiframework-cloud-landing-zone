@@ -4,7 +4,7 @@
 
 ## What Worked Well
 - **ADR-Driven Design:** Writing the Architecture Decision Record first made writing the Terraform code much faster. I knew exactly why I was creating each resource and how it mapped to NIS2/DORA.
-- **Framework Mapping:** Explicitly commenting the Terraform code with the ISO 27001 / NIS2 control references shows auditors exactly how the infrastructure satisfies compliance.
+- **Framework mapping:** Linking selected Terraform resources to control references improves design traceability. It does not demonstrate that the deployed infrastructure satisfies regulatory requirements. Applicability, deployment configuration, test results and control evidence must be reviewed before making an assurance statement.
 - **Validation:** Running `terraform validate` caught a nested block syntax error early, preventing deployment failures.
 
 ## What I Would Do Differently

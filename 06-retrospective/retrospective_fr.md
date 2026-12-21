@@ -4,7 +4,7 @@
 
 ## Ce qui a bien fonctionné
 - **Conception guidée par l'ADR :** Rédiger la Décision d'Architecture (ADR) en premier a rendu l'écriture du code Terraform beaucoup plus rapide. Je savais exactement pourquoi je créais chaque ressource et comment elle se mappait à NIS2/DORA.
-- **Mapping des Frameworks :** Commenter explicitement le code Terraform avec les références des contrôles ISO 27001 / NIS2 montre aux auditeurs exactement comment l'infrastructure satisfait la conformité.
+- **Cartographie des référentiels :** Relier certaines ressources Terraform aux références de contrôles améliore la traçabilité de conception. Cela ne démontre pas que l’infrastructure déployée satisfait les exigences réglementaires. L’applicabilité, la configuration, les résultats des tests et les preuves de contrôle doivent être examinés avant toute déclaration d’assurance.
 - **Validation :** L'exécution de `terraform validate` a détecté une erreur de syntaxe de bloc imbriqué tôt, évitant ainsi des échecs de déploiement.
 
 ## Ce que je ferais différemment

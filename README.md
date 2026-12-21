@@ -7,11 +7,11 @@
 English Version (Scroll down for French Version)
 
 ## Business Problem
-A NIS2 "essential entity" (financial sector) needs to migrate workloads to AWS. Before migration, a landing zone must be established with guardrails that satisfy NIS2, DORA, GDPR, and ISO 27001 Annex A controls; without slowing down delivery.
+A fictional financial-services organisation is preparing AWS workloads for a governed landing zone. DORA applicability must be assessed for the relevant financial entity; any NIS2 applicability must be determined separately against the entity classification and applicable national law. The landing zone is designed to support selected security, privacy and resilience controls; it does not establish regulatory compliance by itself.
 
 ## Key Features
-- **Compliance-Embedded Infrastructure:** Terraform code that put in places a secure AWS landing zone (S3, CloudTrail, IAM, GuardDuty).
-- **Guardrails as Code:** AWS Config rules that automatically detect public buckets, unencrypted storage, and missing logging.
+- **Security baseline as code:** Terraform modules define selected AWS controls for S3, CloudTrail, IAM and GuardDuty. Deployment, configuration and effectiveness require environment-specific validation and evidence.
+- **Guardrails as Code:** Selected AWS Config rules illustrate detection of public storage, missing encryption settings and logging gaps; coverage is limited to the rules implemented in this lab.
 - **Governance Templates:** Includes a Data Protection Impact Assessment (DPIA) template and a DORA ICT Third-Party Register.
 - **Cost Visibility:** Detailed monthly cost estimate for the baseline environment.
 
@@ -41,11 +41,11 @@ A NIS2 "essential entity" (financial sector) needs to migrate workloads to AWS. 
 # Lab 2 : Zone de Transit Cloud (Landing Zone) Multi Frameworks
 
 ## Le Problème Métier
-Une "entité essentielle" au sens de NIS2 (secteur financier) doit migrer ses charges de travail vers AWS. Avant la migration, une Landing Zone doit être établie avec des garde-fous (guardrails) qui satisfont NIS2, DORA, le RGPD et l'ISO 27001, sans ralentir la livraison.
+Une organisation fictive de services financiers prépare des charges de travail AWS dans une landing zone gouvernée. L’applicabilité de DORA doit être évaluée pour l’entité financière concernée ; toute applicabilité de NIS2 doit être déterminée séparément au regard de la classification de l’entité et du droit national applicable. La landing zone vise à soutenir certains contrôles de sécurité, de protection des données et de résilience ; elle ne démontre pas à elle seule la conformité réglementaire.
 
 ## Fonctionnalités Clés
-- **Infrastructure Intégrée :** Code Terraform qui implémente une Landing Zone AWS sécurisée.
-- **Garde-fous as Code :** Règles AWS Config qui détectent automatiquement les buckets publics, le stockage non chiffré et l'absence de journalisation.
+- **Socle de sécurité as Code :** Les modules Terraform définissent certains contrôles AWS pour S3, CloudTrail, IAM et GuardDuty. Le déploiement, la configuration et l’efficacité nécessitent une validation et des preuves adaptées à l’environnement.
+- **Garde-fous as Code :** Certaines règles AWS Config illustrent la détection de stockages publics, de paramètres de chiffrement manquants et de lacunes de journalisation ; la couverture reste limitée aux règles implémentées dans ce laboratoire.
 - **Modèles de Gouvernance :** Inclut un modèle d'AIPD (RGPD) et un Registre des Tiers TIC (DORA).
 - **Visibilité des Coûts :** Estimation détaillée des coûts mensuels.
 

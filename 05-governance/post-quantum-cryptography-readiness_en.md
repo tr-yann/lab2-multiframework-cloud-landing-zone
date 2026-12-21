@@ -44,3 +44,27 @@ For this landing-zone programme:
 - Reassess the plan as ANSSI updates its technical guidance.
 
 Validate compatibility, performance, protocol support, implementation security and certification constraints before production changes. Treat the 2030 objective as a transition-planning deadline, not as evidence that every product or use case can be migrated without engineering work.
+
+
+## 18 December 2026 ANSSI update: reprioritise trust and identity
+
+ANSSI's 18 December 2026 notice reinforces accelerated post-quantum migration and adds interim hardening guidance for conventional public-key mechanisms. It recommends, where applicable, elliptic-curve parameter sizes of at least 384 bits and RSA parameter sizes of at least 3072 bits, using larger supported parameters where possible. These are transitional measures for conventional cryptography; they are **not** post-quantum cryptography and do not replace migration to standardised PQC.
+
+For this programme, update the migration sequence as follows:
+
+- Bring trust services forward in the roadmap: certificate authorities, PKI, identity and authentication services, digital signatures, code and firmware signing, HSMs and hardware roots of trust. Plan certificate-authority transition early because procurement, interoperability and re-issuance can take substantial time.
+- Adopt hybrid post-quantum key establishment in supported internet protocols as soon as compatibility and operational testing permit. Treat post-quantum certificate signatures separately: ANSSI notes that this area is not yet sufficiently mature for a blanket production migration, so apply its current interim signature guidance and track standards and vendor readiness.
+- Maintain a risk-ranked cryptographic inventory rather than waiting for a perfect enterprise-wide inventory. Prioritise sensitive data with long confidentiality or integrity requirements, internet-facing services, critical business applications, identity infrastructure and systems with long hardware lifecycles.
+- For every critical asset, record algorithms and parameters, protocol and certificate dependencies, key/certificate lifetime, data-retention horizon, owner, supplier, upgrade path, operational constraints and target milestone. Do not record secret key material.
+- Run parallel workstreams for discovery, supplier engagement, architecture, testing, procurement and migration. Require technical evidence from suppliers: supported standards and protocol versions, product/firmware roadmap, interoperability results, validated implementation information, upgrade and rollback procedures, and end-of-support dates.
+- Triage non-upgradable systems explicitly. Record why an upgrade is unavailable, the business and safety impact, compensating controls (for example restricted connectivity, segmentation, monitoring and controlled access), replacement options, residual risk owner and review date. Segmentation reduces reachability; it does not repair the cryptographic weakness.
+- Fund the programme through staged business cases covering discovery, engineering, certificate and key infrastructure, HSM capacity, testing, vendor costs, legacy replacement and operational change. Report progress and residual exposure to executive governance, not only inventory gaps.
+- Do not rush untested mass key rotation, certificate replacement or cipher-suite changes. Test interoperability, performance, availability, recovery and rollback in representative environments before production rollout.
+
+This lab is a planning and governance artefact, not a deployed migration. Its milestones and control evidence must be populated for the actual organisation and validated against current ANSSI, NIST and applicable sector guidance.
+
+## Sources
+- [ANSSI: Courbes elliptiques et transition post-quantique (18 December 2026)](https://cyber.gouv.fr/actualites/courbes-elliptiques-et-transition-post-quantique/)
+- [ANSSI: Post-quantum cryptography FAQ](https://cyber.gouv.fr/enjeux-technologiques/cryptographie-post-quantique/faq-pqc/)
+- [NSA: Immediate transition to post-quantum cryptography (2 December 2026)](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/)
+- [NISTIR 8547: Transition to Post-Quantum Cryptography Standards](https://doi.org/10.6028/NIST.IR.8547)

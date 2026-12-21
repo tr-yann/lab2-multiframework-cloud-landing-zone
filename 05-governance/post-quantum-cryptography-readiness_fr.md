@@ -44,3 +44,27 @@ Pour le programme de landing zone :
 - Réexaminer le plan lorsque l'ANSSI actualise ses recommandations techniques.
 
 Avant toute modification en production, valider la compatibilité, les performances, le support des protocoles, la sécurité des implémentations et les contraintes de certification. Considérer l'objectif de 2030 comme une échéance de planification de la transition, et non comme la preuve que chaque produit ou usage peut être migré sans travaux d'ingénierie.
+
+
+## Mise à jour ANSSI du 18 décembre 2026 : reprioriser la confiance et les identités
+
+L’avis de l’ANSSI du 18 décembre 2026 renforce l’accélération de la migration post-quantique et ajoute des recommandations transitoires de durcissement des mécanismes asymétriques conventionnels. Lorsque cela est applicable, l’ANSSI recommande des paramètres de courbes elliptiques d’au moins 384 bits et des paramètres RSA d’au moins 3072 bits, en privilégiant les tailles supérieures prises en charge. Ces mesures transitoires concernent la cryptographie conventionnelle : elles ne constituent **pas** de la cryptographie post-quantique et ne remplacent pas la migration vers une PQC standardisée.
+
+Pour ce programme, réviser l’ordre des travaux comme suit :
+
+- Faire remonter les services de confiance dans la feuille de route : autorités de certification, PKI, services d’identité et d’authentification, signatures numériques, signatures de code et de micrologiciels, HSM et racines matérielles de confiance. Planifier tôt la transition des autorités de certification, car les achats, l’interopérabilité et le renouvellement des certificats peuvent prendre du temps.
+- Adopter dès que possible l’établissement de clés post-quantique hybride dans les protocoles Internet qui le prennent en charge, après validation de la compatibilité et tests opérationnels. Traiter séparément les signatures post-quantiques dans les certificats : l’ANSSI indique que ce domaine n’est pas encore suffisamment mature pour une migration générale en production. Appliquer ses recommandations transitoires actuelles pour les signatures et suivre l’évolution des normes et des fournisseurs.
+- Tenir un inventaire cryptographique priorisé par le risque plutôt que d’attendre un inventaire exhaustif parfait. Prioriser les données sensibles dont la confidentialité ou l’intégrité doit être préservée longtemps, les services exposés sur Internet, les applications métier critiques, l’infrastructure d’identité et les systèmes dont le cycle de vie matériel est long.
+- Pour chaque actif critique, consigner les algorithmes et paramètres, les dépendances protocolaires et certificats, la durée de vie des clés/certificats, la durée de conservation des données, le propriétaire, le fournisseur, la voie de mise à niveau, les contraintes opérationnelles et le jalon cible. Ne jamais consigner le matériel secret des clés.
+- Mener en parallèle les travaux d’inventaire, de dialogue fournisseurs, d’architecture, de tests, d’achats et de migration. Exiger des preuves techniques des fournisseurs : normes et versions de protocoles prises en charge, feuille de route produit/micrologiciel, résultats d’interopérabilité, informations de validation des implémentations, procédures de mise à niveau et de retour arrière, dates de fin de support.
+- Qualifier explicitement les systèmes non évolutifs. Consigner l’absence de mise à niveau, les impacts métier et sûreté, les mesures compensatoires (par exemple restriction des connexions, segmentation, surveillance et contrôle des accès), les options de remplacement, le propriétaire du risque résiduel et la date de réexamen. La segmentation réduit l’accessibilité ; elle ne corrige pas la faiblesse cryptographique.
+- Financer le programme par étapes, au moyen de business cases couvrant l’inventaire, l’ingénierie, les infrastructures de certificats et de clés, les capacités HSM, les tests, les coûts fournisseurs, le remplacement des systèmes historiques et la conduite du changement. Rendre compte aux instances exécutives de l’avancement et du risque résiduel, pas uniquement des lacunes d’inventaire.
+- Ne pas précipiter une rotation massive non testée des clés, un renouvellement des certificats ou un changement des suites cryptographiques. Tester l’interopérabilité, les performances, la disponibilité, la reprise et le retour arrière dans des environnements représentatifs avant le déploiement en production.
+
+Ce laboratoire est un livrable de planification et de gouvernance, et non une migration déployée. Ses jalons et preuves de contrôle doivent être renseignés pour l’organisation concernée et validés au regard des recommandations ANSSI, NIST et sectorielles en vigueur.
+
+## Sources
+- [ANSSI : Courbes elliptiques et transition post-quantique (18 décembre 2026)](https://cyber.gouv.fr/actualites/courbes-elliptiques-et-transition-post-quantique/)
+- [ANSSI : FAQ sur la cryptographie post-quantique](https://cyber.gouv.fr/enjeux-technologiques/cryptographie-post-quantique/faq-pqc/)
+- [NSA : transition immédiate vers la cryptographie post-quantique (2 décembre 2026)](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/)
+- [NISTIR 8547 : Transition to Post-Quantum Cryptography Standards](https://doi.org/10.6028/NIST.IR.8547)
