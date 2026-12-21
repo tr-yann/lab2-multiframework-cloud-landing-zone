@@ -68,3 +68,24 @@ This lab is a planning and governance artefact, not a deployed migration. Its mi
 - [ANSSI: Post-quantum cryptography FAQ](https://cyber.gouv.fr/enjeux-technologiques/cryptographie-post-quantique/faq-pqc/)
 - [NSA: Immediate transition to post-quantum cryptography (2 December 2026)](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/)
 - [NISTIR 8547: Transition to Post-Quantum Cryptography Standards](https://doi.org/10.6028/NIST.IR.8547)
+
+
+## Executive reprioritisation: trust roots and certificate lifecycle
+
+The 18 December 2026 Dark Reading report describes CISOs bringing trust infrastructure forward in their migration plans: certificate authorities, public-key infrastructure, digital signatures, identity, code signing and firmware signing. It also reports accelerated browser and cloud-provider certificate changes. Treat these as planning signals, then verify every date and product-specific requirement directly against the relevant vendor's current policy before changing production certificates.
+
+For this landing-zone work, add an immediate trust-root workstream alongside data-in-transit and long-lived-data protection:
+
+- Identify public and private certificate authorities, root and intermediate certificates, TLS termination points, workload identities, service-to-service authentication, VPNs, code and firmware-signing chains, HSMs and managed key services.
+- Build a certificate dependency map: issuer, key type and size, signature algorithm, relying services, renewal/expiry date, trust store, owner, vendor, replacement path and outage impact. Do not assume a certificate inventory alone identifies all cryptographic use.
+- Confirm which trust chains and key types are affected by each browser, operating-system, cloud or partner policy change. Distinguish public root stores from privately managed trust stores; scope differs.
+- Prioritise CA and trust-anchor transition early because downstream certificates and services depend on them. Plan re-issuance, dual operation, interoperability tests, rollback and customer communication.
+- Run parallel tracks for hybrid key establishment and conventional signature hardening. The ANSSI's interim parameter guidance is not PQC; certificate-signature migration has distinct maturity and compatibility constraints.
+- Avoid emergency bulk replacement based solely on media reports. The Dark Reading report does not disclose the full technical details or severity of the reported weaknesses. Follow current ANSSI, NIST and vendor advisories, preserve cryptographic agility and base changes on verified product exposure.
+
+The report is a strategic signal, not a substitute for technical advisories. The UK NCSC has separately stated that its advice remains to migrate on the existing recommended timetable and that the theoretical lattice research does not threaten standardised ML-KEM and ML-DSA in practical terms. Keep that distinction explicit: assess conventional ECC and trust-root exposure separately from the security of standardised post-quantum algorithms.
+
+## Additional sources
+- [Dark Reading: How CISOs Are Compressing Post-Quantum Migration Plans (18 December 2026)](https://www.darkreading.com/cybersecurity-operations/how-ciso-compressing-post-quantum-migration-plans)
+- [UK NCSC: Statement on recent post-quantum cryptography research (1 December 2026)](https://www.ncsc.gov.uk/sites/default/files/2026-12/NCSC-statement-on-recent-post-quantum-cryptography-research_1.pdf)
+- [ANSSI: Courbes elliptiques et transition post-quantique (18 December 2026)](https://cyber.gouv.fr/actualites/courbes-elliptiques-et-transition-post-quantique/)

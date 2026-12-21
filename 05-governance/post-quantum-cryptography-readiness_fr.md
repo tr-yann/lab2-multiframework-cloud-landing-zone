@@ -68,3 +68,24 @@ Ce laboratoire est un livrable de planification et de gouvernance, et non une mi
 - [ANSSI : FAQ sur la cryptographie post-quantique](https://cyber.gouv.fr/enjeux-technologiques/cryptographie-post-quantique/faq-pqc/)
 - [NSA : transition immédiate vers la cryptographie post-quantique (2 décembre 2026)](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/)
 - [NISTIR 8547 : Transition to Post-Quantum Cryptography Standards](https://doi.org/10.6028/NIST.IR.8547)
+
+
+## Repriorisation exécutive : racines de confiance et cycle de vie des certificats
+
+L’article de Dark Reading du 18 décembre 2026 décrit des RSSI qui font remonter les infrastructures de confiance dans leurs plans de migration : autorités de certification, infrastructures à clés publiques, signatures numériques, identités, signatures de code et de micrologiciels. Il rapporte également l’accélération de changements de certificats chez des fournisseurs de navigateurs et de services cloud. Il s’agit de signaux de planification ; vérifier chaque date et exigence propre à un produit directement dans la politique actuelle du fournisseur avant toute modification des certificats en production.
+
+Pour ce laboratoire de landing zone, ajouter un chantier immédiat consacré aux racines de confiance, en parallèle de la protection des données en transit et des données sensibles à longue durée de vie :
+
+- Identifier les autorités de certification publiques et privées, certificats racines et intermédiaires, points de terminaison TLS, identités de charges de travail, authentification interservices, VPN, chaînes de signature de code et de micrologiciels, HSM et services de gestion de clés.
+- Construire une cartographie des dépendances de certificats : émetteur, type et taille de clé, algorithme de signature, services dépendants, date de renouvellement/expiration, magasin de confiance, propriétaire, fournisseur, voie de remplacement et impact d’une interruption. Un inventaire des seuls certificats ne recense pas nécessairement tous les usages cryptographiques.
+- Confirmer les chaînes de confiance et types de clés concernés par chaque évolution de politique des navigateurs, systèmes d’exploitation, fournisseurs cloud ou partenaires. Distinguer les magasins publics de racines de confiance des magasins privés administrés localement ; leur périmètre diffère.
+- Prioriser tôt la transition des autorités de certification et des ancres de confiance, car les certificats et services en aval en dépendent. Planifier le renouvellement, la coexistence temporaire, les tests d’interopérabilité, le retour arrière et la communication client.
+- Mener en parallèle les chantiers d’établissement de clés hybride et de renforcement transitoire des signatures conventionnelles. Les paramètres transitoires recommandés par l’ANSSI ne constituent pas de la PQC ; la migration des signatures dans les certificats présente des contraintes distinctes de maturité et de compatibilité.
+- Éviter un remplacement massif en urgence fondé uniquement sur des articles de presse. Le rapport de Dark Reading ne divulgue pas l’ensemble des détails techniques ni la gravité des faiblesses rapportées. Suivre les avis ANSSI, NIST et fournisseurs en vigueur, préserver l’agilité cryptographique et fonder les changements sur une exposition produit vérifiée.
+
+L’article constitue un signal stratégique, pas un substitut aux avis techniques. Le NCSC britannique a indiqué séparément que ses recommandations de migration selon le calendrier existant restent inchangées et que les travaux théoriques sur les réseaux euclidiens ne menacent pas, en pratique, les algorithmes standardisés ML-KEM et ML-DSA. Maintenir cette distinction : évaluer séparément l’exposition liée à ECC conventionnelle et aux racines de confiance, d’une part, et la sécurité des algorithmes post-quantiques standardisés, d’autre part.
+
+## Sources complémentaires
+- [Dark Reading : How CISOs Are Compressing Post-Quantum Migration Plans (18 décembre 2026)](https://www.darkreading.com/cybersecurity-operations/how-ciso-compressing-post-quantum-migration-plans)
+- [NCSC britannique : Statement on recent post-quantum cryptography research (1 décembre 2026)](https://www.ncsc.gov.uk/sites/default/files/2026-12/NCSC-statement-on-recent-post-quantum-cryptography-research_1.pdf)
+- [ANSSI : Courbes elliptiques et transition post-quantique (18 décembre 2026)](https://cyber.gouv.fr/actualites/courbes-elliptiques-et-transition-post-quantique/)
