@@ -3,7 +3,7 @@
 # Correspondance BSI C5:2026
 
 ## Périmètre
-Le Cloud Computing Compliance Criteria Catalogue (C5) est le référentiel allemand du BSI pour les services cloud sécurisés. C5:2026 remplace C5:2020, renforce les critères de multi-tenance et de souveraineté, et introduit des sous-critères. Il s'adresse aux fournisseurs cloud professionnels, auditeurs et clients.
+Le Cloud Computing Compliance Criteria Catalogue (C5) est le référentiel allemand du BSI pour les services cloud sécurisés. C5:2026 constitue la dernière révision substantielle du catalogue et remplace C5:2020. Ses critères s'appliquent aux missions d'assurance dont la date ou la période commence le 1er juin 2027 ou après ; une adoption anticipée est autorisée. D'ici là, confirmer l'édition applicable à la période d'assurance concernée. Le catalogue s'adresse aux fournisseurs cloud, auditeurs et clients.
 
 ## Domaines clés
 - IAM et gestion des accès.
