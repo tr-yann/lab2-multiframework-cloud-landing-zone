@@ -28,7 +28,7 @@ run "security_baseline_plan" {
   }
 
   assert {
-    condition     = aws_s3_bucket_server_side_encryption_configuration.log_encryption.rule[0].apply_server_side_encryption_by_default[0].sse_algorithm == "AES256"
+    condition     = contains(flatten([for rule in aws_s3_bucket_server_side_encryption_configuration.log_encryption.rule : [for encryption in rule.apply_server_side_encryption_by_default : encryption.sse_algorithm]]), "AES256")
     error_message = "The log archive must enforce server-side encryption."
   }
 
