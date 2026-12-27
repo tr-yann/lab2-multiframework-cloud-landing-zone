@@ -67,6 +67,7 @@ jobs:
           terraform -chdir=03-implementation fmt -check -recursive
           terraform -chdir=03-implementation init -backend=false -input=false
           terraform -chdir=03-implementation validate
+          terraform -chdir=03-implementation test -no-color
       - name: Run automated tests
         run: |
           if find . -type f -path "*/test*.py" -not -path "*/.venv/*" | grep -q .; then
