@@ -1,4 +1,4 @@
-# lab2-multiframework-cloud-landing-zone — Dual-door pathway application / Application aux parcours des deux portes
+# lab2-multiframework-cloud-landing-zone - Dual-door pathway application / Application aux parcours des deux portes
 
 **Professional identity / Identité professionnelle:** A primary; B supporting.
 
