@@ -12,3 +12,7 @@ output "guardduty_detector_id" {
   description = "ID of the GuardDuty detector"
   value       = aws_guardduty_detector.main.id
 }
+output "log_archive_kms_key_arn" {
+  description = "ARN of the dedicated KMS key used for central audit-log encryption"
+  value       = aws_kms_key.log_archive.arn
+}

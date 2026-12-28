@@ -12,6 +12,14 @@ mock_provider "aws" {
       name = "eu-west-3"
     }
   }
+
+  mock_resource "aws_kms_key" {
+    defaults = {
+      arn     = "arn:aws:kms:eu-west-3:123456789012:key/11111111-2222-3333-4444-555555555555"
+      key_id  = "11111111-2222-3333-4444-555555555555"
+      key_arn = "arn:aws:kms:eu-west-3:123456789012:key/11111111-2222-3333-4444-555555555555"
+    }
+  }
 }
 
 run "security_baseline_plan" {
@@ -28,8 +36,8 @@ run "security_baseline_plan" {
   }
 
   assert {
-    condition     = contains(flatten([for rule in aws_s3_bucket_server_side_encryption_configuration.log_encryption.rule : [for encryption in rule.apply_server_side_encryption_by_default : encryption.sse_algorithm]]), "AES256")
-    error_message = "The log archive must enforce server-side encryption."
+    condition     = anytrue([for rule in aws_s3_bucket_server_side_encryption_configuration.log_encryption.rule : anytrue([for encryption in rule.apply_server_side_encryption_by_default : encryption.sse_algorithm == "aws:kms"])])
+    error_message = "The log archive must enforce KMS-backed server-side encryption."
   }
 
   assert {
@@ -55,5 +63,51 @@ run "security_baseline_plan" {
   assert {
     condition     = aws_iam_account_password_policy.strict.minimum_password_length == 15
     error_message = "The IAM password baseline must require at least 15 characters."
+  }
+}
+
+run "kms_log_archive_assurance" {
+  command = apply
+
+  assert {
+    condition = anytrue([
+      for rule in aws_s3_bucket_server_side_encryption_configuration.log_encryption.rule :
+      anytrue([
+        for encryption in rule.apply_server_side_encryption_by_default :
+        encryption.sse_algorithm == "aws:kms" &&
+        encryption.kms_master_key_id == aws_kms_key.log_archive.arn
+      ])
+    ])
+    error_message = "The S3 archive must use the dedicated KMS key."
+  }
+
+  assert {
+    condition     = aws_cloudtrail.main.kms_key_id == aws_kms_key.log_archive.arn
+    error_message = "CloudTrail must use the dedicated log archive KMS key."
+  }
+
+  assert {
+    condition     = aws_kms_key.log_archive.enable_key_rotation
+    error_message = "The central log archive KMS key must have automatic rotation enabled."
+  }
+
+  assert {
+    condition     = aws_kms_key.log_archive.deletion_window_in_days >= 30
+    error_message = "The KMS key deletion window must allow a controlled recovery period."
+  }
+
+  assert {
+    condition     = aws_kms_alias.log_archive.target_key_id == aws_kms_key.log_archive.key_id
+    error_message = "The log archive KMS alias must resolve to the dedicated key."
+  }
+
+  assert {
+    condition = anytrue([
+      for statement in jsondecode(aws_s3_bucket_policy.allow_cloudtrail.policy).Statement :
+      statement.Sid == "DenyInsecureTransport" &&
+      statement.Effect == "Deny" &&
+      try(statement.Condition.Bool["aws:SecureTransport"] == "false", false)
+    ])
+    error_message = "The log archive bucket policy must deny insecure transport."
   }
 }

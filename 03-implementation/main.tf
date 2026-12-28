@@ -12,9 +12,50 @@ provider "aws" {
   region = "eu-west-3" # Paris — Data residency for GDPR/NIS2
 }
 
+
+# -----------------------------------------------------------------------------
+# 0. Dedicated log-archive KMS key
+# CloudTrail uses this key for log-file encryption; rotation is enabled.
+# -----------------------------------------------------------------------------
 data "aws_caller_identity" "current" {}
 
 data "aws_region" "current" {}
+
+resource "aws_kms_key" "log_archive" {
+  description             = "Lab 2 central audit log archive encryption key"
+  enable_key_rotation     = true
+  deletion_window_in_days = 30
+  policy = jsonencode({
+    Version = "2012-10-17"
+    Statement = [
+      {
+        Sid       = "EnableAccountAdministration"
+        Effect    = "Allow"
+        Principal = { AWS = "arn:aws:iam::${data.aws_caller_identity.current.account_id}:root" }
+        Action    = "kms:*"
+        Resource  = "*"
+      },
+      {
+        Sid       = "AllowCloudTrailToEncryptTrailLogs"
+        Effect    = "Allow"
+        Principal = { Service = "cloudtrail.amazonaws.com" }
+        Action    = ["kms:GenerateDataKey*", "kms:DescribeKey"]
+        Resource  = "*"
+        Condition = {
+          StringEquals = { "aws:SourceAccount" = data.aws_caller_identity.current.account_id }
+          ArnEquals = {
+            "aws:SourceArn" = "arn:aws:cloudtrail:${data.aws_region.current.name}:${data.aws_caller_identity.current.account_id}:trail/lab2-org-trail"
+          }
+        }
+      }
+    ]
+  })
+}
+
+resource "aws_kms_alias" "log_archive" {
+  name          = "alias/lab2-central-log-archive"
+  target_key_id = aws_kms_key.log_archive.key_id
+}
 
 # -----------------------------------------------------------------------------
 # 1. Centralized Logging (S3)
@@ -38,7 +79,8 @@ resource "aws_s3_bucket_server_side_encryption_configuration" "log_encryption" {
   bucket = aws_s3_bucket.log_archive.id
   rule {
     apply_server_side_encryption_by_default {
-      sse_algorithm = "AES256"
+      sse_algorithm     = "aws:kms"
+      kms_master_key_id = aws_kms_key.log_archive.arn
     }
   }
 }
@@ -62,6 +104,7 @@ resource "aws_cloudtrail" "main" {
   include_global_service_events = true
   is_multi_region_trail         = true
   enable_log_file_validation    = true
+  kms_key_id                    = aws_kms_key.log_archive.arn
 
   depends_on = [aws_s3_bucket_policy.allow_cloudtrail]
 }
@@ -72,6 +115,14 @@ resource "aws_s3_bucket_policy" "allow_cloudtrail" {
   policy = jsonencode({
     Version = "2012-10-17"
     Statement = [
+      {
+        Sid       = "DenyInsecureTransport"
+        Effect    = "Deny"
+        Principal = "*"
+        Action    = "s3:*"
+        Resource  = [aws_s3_bucket.log_archive.arn, "${aws_s3_bucket.log_archive.arn}/*"]
+        Condition = { Bool = { "aws:SecureTransport" = "false" } }
+      },
       {
         Sid       = "AWSCloudTrailAclCheck"
         Effect    = "Allow"
