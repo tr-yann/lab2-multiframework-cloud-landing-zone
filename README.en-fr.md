@@ -27,7 +27,7 @@ A fictional financial-services organisation is preparing AWS workloads for a gov
 - [Audit-log encryption and KMS assurance (EN)](05-governance/audit-log-encryption-assurance.en.md)
 - [Assurance du chiffrement des journaux et de KMS (FR)](05-governance/audit-log-encryption-assurance.fr.md)
 
-- [Cost estimate (EN)]([English](03-implementation/cost-estimate.en.md) | [Français](03-implementation/cost-estimate.fr.md))
+- [Cost estimate (EN)](03-implementation/cost-estimate.en.md)
 - [Estimation des coûts (FR)](03-implementation/cost-estimate.fr.md)
 - [Post-quantum cryptography readiness (EN)](05-governance/post-quantum-cryptography-readiness.en.md)
 - [Préparation à la cryptographie post-quantique (FR)](05-governance/post-quantum-cryptography-readiness.fr.md)
