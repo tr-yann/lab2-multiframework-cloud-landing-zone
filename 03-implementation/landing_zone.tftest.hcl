@@ -28,7 +28,7 @@ run "security_baseline_plan" {
   }
 
   assert {
-    condition     = aws_s3_bucket_server_side_encryption_configuration.log_encryption.rule[0].apply_server_side_encryption_by_default[0].sse_algorithm == "aws:kms" && aws_s3_bucket_server_side_encryption_configuration.log_encryption.rule[0].apply_server_side_encryption_by_default[0].kms_master_key_id == aws_kms_key.log_archive.arn
+    condition     = anytrue([for rule in aws_s3_bucket_server_side_encryption_configuration.log_encryption.rule : anytrue([for encryption in rule.apply_server_side_encryption_by_default : encryption.sse_algorithm == "aws:kms" && encryption.kms_master_key_id == aws_kms_key.log_archive.arn])])
     error_message = "The log archive must enforce KMS-backed server-side encryption."
   }
 
@@ -59,7 +59,7 @@ run "security_baseline_plan" {
 }
 
 run "kms_log_archive_assurance" {
-  command = plan
+  command = apply
 
   assert {
     condition     = aws_kms_key.log_archive.enable_key_rotation
