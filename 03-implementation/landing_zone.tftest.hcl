@@ -12,6 +12,14 @@ mock_provider "aws" {
       name = "eu-west-3"
     }
   }
+
+  mock_resource "aws_kms_key" {
+    defaults = {
+      arn     = "arn:aws:kms:eu-west-3:123456789012:key/11111111-2222-3333-4444-555555555555"
+      key_id  = "11111111-2222-3333-4444-555555555555"
+      key_arn = "arn:aws:kms:eu-west-3:123456789012:key/11111111-2222-3333-4444-555555555555"
+    }
+  }
 }
 
 run "security_baseline_plan" {
