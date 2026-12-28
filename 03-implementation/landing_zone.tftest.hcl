@@ -28,8 +28,8 @@ run "security_baseline_plan" {
   }
 
   assert {
-    condition     = contains(flatten([for rule in aws_s3_bucket_server_side_encryption_configuration.log_encryption.rule : [for encryption in rule.apply_server_side_encryption_by_default : encryption.sse_algorithm]]), "AES256")
-    error_message = "The log archive must enforce server-side encryption."
+    condition     = aws_s3_bucket_server_side_encryption_configuration.log_encryption.rule[0].apply_server_side_encryption_by_default[0].sse_algorithm == "aws:kms" && aws_s3_bucket_server_side_encryption_configuration.log_encryption.rule[0].apply_server_side_encryption_by_default[0].kms_master_key_id == aws_kms_key.log_archive.arn
+    error_message = "The log archive must enforce KMS-backed server-side encryption."
   }
 
   assert {
@@ -43,7 +43,7 @@ run "security_baseline_plan" {
   }
 
   assert {
-    condition     = aws_cloudtrail.main.is_multi_region_trail && aws_cloudtrail.main.enable_log_file_validation
+    condition     = aws_cloudtrail.main.is_multi_region_trail && aws_cloudtrail.main.enable_log_file_validation && aws_cloudtrail.main.kms_key_id == aws_kms_key.log_archive.arn
     error_message = "CloudTrail must be multi-region and validate log-file integrity."
   }
 
@@ -55,5 +55,34 @@ run "security_baseline_plan" {
   assert {
     condition     = aws_iam_account_password_policy.strict.minimum_password_length == 15
     error_message = "The IAM password baseline must require at least 15 characters."
+  }
+}
+
+run "kms_log_archive_assurance" {
+  command = plan
+
+  assert {
+    condition     = aws_kms_key.log_archive.enable_key_rotation
+    error_message = "The central log archive KMS key must have automatic rotation enabled."
+  }
+
+  assert {
+    condition     = aws_kms_key.log_archive.deletion_window_in_days >= 30
+    error_message = "The KMS key deletion window must allow a controlled recovery period."
+  }
+
+  assert {
+    condition     = aws_kms_alias.log_archive.target_key_id == aws_kms_key.log_archive.key_id
+    error_message = "The log archive KMS alias must resolve to the dedicated key."
+  }
+
+  assert {
+    condition = anytrue([
+      for statement in jsondecode(aws_s3_bucket_policy.allow_cloudtrail.policy).Statement :
+      statement.Sid == "DenyInsecureTransport" &&
+      statement.Effect == "Deny" &&
+      try(statement.Condition.Bool["aws:SecureTransport"] == "false", false)
+    ])
+    error_message = "The log archive bucket policy must deny insecure transport."
   }
 }
