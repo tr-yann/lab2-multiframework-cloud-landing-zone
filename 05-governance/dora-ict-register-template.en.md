@@ -1,4 +1,4 @@
-[Lire en Français](dora-ict-register-template_fr.md) | English Version
+[Lire en Français](dora-ict-register-template.fr.md) | English Version
 
 # DORA Register of Information - ICT Third-Party Arrangements
 

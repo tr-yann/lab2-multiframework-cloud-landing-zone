@@ -1,4 +1,4 @@
-﻿[Lire en Français](cloud-shared-responsibility-assurance_fr.md) | English Version
+[Lire en Français](cloud-shared-responsibility-assurance.fr.md) | English Version
 
 # Cloud Shared Responsibility & Customer Assurance
 

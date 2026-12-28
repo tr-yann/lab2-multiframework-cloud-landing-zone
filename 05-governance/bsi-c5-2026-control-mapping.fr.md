@@ -1,4 +1,4 @@
-﻿[Read in English](bsi-c5-2026-control-mapping_en.md) | Version Française
+[Read in English](bsi-c5-2026-control-mapping.en.md) | Version Française
 
 # Correspondance BSI C5:2026
 

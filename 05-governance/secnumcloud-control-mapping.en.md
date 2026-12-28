@@ -1,4 +1,4 @@
-﻿[Lire en Français](secnumcloud-control-mapping_fr.md) | English Version
+[Lire en Français](secnumcloud-control-mapping.fr.md) | English Version
 
 # SecNumCloud 3.2 Control Mapping (ANSSI)
 

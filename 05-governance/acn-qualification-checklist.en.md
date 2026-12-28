@@ -1,4 +1,4 @@
-﻿[Lire en Français](acn-qualification-checklist_fr.md) | English Version
+[Lire en Français](acn-qualification-checklist.fr.md) | English Version
 
 # ACN Cloud Qualification Checklist (Italy)
 

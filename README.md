@@ -1,4 +1,4 @@
-﻿# Lab 2: Multi Framework Baseline Cloud Landing Zone
+# Lab 2: Multi Framework Baseline Cloud Landing Zone
 
 [English](#english-version) | [Français](#french-version)
 
@@ -24,13 +24,13 @@ A fictional financial-services organisation is preparing AWS workloads for a gov
 
 ## Additional language resource / Ressource linguistique complémentaire
 
-- [Audit-log encryption and KMS assurance (EN)](05-governance/audit-log-encryption-assurance_en.md)
-- [Assurance du chiffrement des journaux et de KMS (FR)](05-governance/audit-log-encryption-assurance_fr.md)
+- [Audit-log encryption and KMS assurance (EN)](05-governance/audit-log-encryption-assurance.en.md)
+- [Assurance du chiffrement des journaux et de KMS (FR)](05-governance/audit-log-encryption-assurance.fr.md)
 
 - [Cost estimate (EN)](03-implementation/cost-estimate.md)
-- [Estimation des coûts (FR)](03-implementation/cost-estimate_fr.md)
-- [Post-quantum cryptography readiness (EN)](05-governance/post-quantum-cryptography-readiness_en.md)
-- [Préparation à la cryptographie post-quantique (FR)](05-governance/post-quantum-cryptography-readiness_fr.md)
+- [Estimation des coûts (FR)](03-implementation/cost-estimate.fr.md)
+- [Post-quantum cryptography readiness (EN)](05-governance/post-quantum-cryptography-readiness.en.md)
+- [Préparation à la cryptographie post-quantique (FR)](05-governance/post-quantum-cryptography-readiness.fr.md)
 
 
 ---
@@ -63,9 +63,9 @@ Une organisation fictive de services financiers prépare des charges de travail 
 
 ## Advanced threat and resilience assurance / Assurance des menaces et de la résilience
 
-- [Advanced threat and resilience assurance (EN/FR)](docs/ADVANCED_THREAT_AND_RESILIENCE_ASSURANCE_EN_FR.md)
+- [Advanced threat and resilience assurance (EN/FR)](docs/ADVANCED_THREAT_AND_RESILIENCE_ASSURANCE.en-fr.md)
 
 ## Governance and leadership resources
 
-- [Cloud platform governance (EN)](05-governance/cloud-platform-governance_en.md)
-- [Cloud platform governance (FR)](05-governance/cloud-platform-governance_fr.md)
+- [Cloud platform governance (EN)](05-governance/cloud-platform-governance.en.md)
+- [Cloud platform governance (FR)](05-governance/cloud-platform-governance.fr.md)

@@ -30,6 +30,6 @@ Les artefacts du portfolio ne constituent pas des missions client antérieures, 
 
 ## Governing matrix / Matrice de référence
 
-See the [Dual-Door Portfolio Pathway Matrix](https://github.com/tr-yann/tr-yann/blob/main/docs/PORTFOLIO_PATHWAY_MATRIX_EN_FR.md) and [Master Specification](https://github.com/tr-yann/tr-yann/blob/main/docs/PORTFOLIO_MASTER_SPEC_EN.md) for shared definitions, MSc IBM alignment, research boundaries and completion gates.
+See the [Dual-Door Portfolio Pathway Matrix](https://github.com/tr-yann/tr-yann/blob/main/docs/PORTFOLIO_PATHWAY_MATRIX.en-fr.md) and [Master Specification](https://github.com/tr-yann/tr-yann/blob/main/docs/PORTFOLIO_MASTER_SPEC.en.md) for shared definitions, MSc IBM alignment, research boundaries and completion gates.
 
-Voir la [matrice des parcours du portfolio à double identité](https://github.com/tr-yann/tr-yann/blob/main/docs/PORTFOLIO_PATHWAY_MATRIX_EN_FR.md) et la [spécification directrice](https://github.com/tr-yann/tr-yann/blob/main/docs/PORTFOLIO_MASTER_SPEC_EN.md) pour les définitions communes, la correspondance MSc IBM, les limites de recherche et les critères de clôture.
+Voir la [matrice des parcours du portfolio à double identité](https://github.com/tr-yann/tr-yann/blob/main/docs/PORTFOLIO_PATHWAY_MATRIX.en-fr.md) et la [spécification directrice](https://github.com/tr-yann/tr-yann/blob/main/docs/PORTFOLIO_MASTER_SPEC.en.md) pour les définitions communes, la correspondance MSc IBM, les limites de recherche et les critères de clôture.

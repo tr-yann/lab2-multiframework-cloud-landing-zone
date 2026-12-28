@@ -1,4 +1,4 @@
-﻿[Lire en Français](post-quantum-cryptography-readiness_fr.md) | English Version
+[Lire en Français](post-quantum-cryptography-readiness.fr.md) | English Version
 
 # Post-Quantum Cryptography Readiness
 

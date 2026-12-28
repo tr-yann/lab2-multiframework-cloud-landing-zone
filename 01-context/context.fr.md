@@ -1,4 +1,4 @@
-[Read in English](context_en.md) | Version Française
+[Read in English](context.en.md) | Version Française
 
 # Contexte : Landing zone cloud intégrant la conformité
 

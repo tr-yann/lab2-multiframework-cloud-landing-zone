@@ -1,4 +1,4 @@
-[Read in English](dora-ict-register-template_en.md) | Version Française
+[Read in English](dora-ict-register-template.en.md) | Version Française
 
 # Registre d'informations DORA - Accords avec des prestataires tiers TIC
 

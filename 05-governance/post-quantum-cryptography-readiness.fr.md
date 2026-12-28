@@ -1,4 +1,4 @@
-﻿[Read in English](post-quantum-cryptography-readiness_en.md) | Version Française
+[Read in English](post-quantum-cryptography-readiness.en.md) | Version Française
 
 # Préparation à la Cryptographie Post-Quantique
 

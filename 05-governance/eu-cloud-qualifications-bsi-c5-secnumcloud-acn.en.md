@@ -1,4 +1,4 @@
-﻿[Lire en Français](eu-cloud-qualifications-bsi-c5-secnumcloud-acn_fr.md) | English Version
+[Lire en Français](eu-cloud-qualifications-bsi-c5-secnumcloud-acn.fr.md) | English Version
 
 # EU Cloud Qualifications: BSI C5, SecNumCloud, ACN
 
