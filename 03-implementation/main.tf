@@ -61,7 +61,7 @@ resource "aws_cloudtrail" "main" {
   s3_bucket_name                = aws_s3_bucket.log_archive.id
   include_global_service_events = true
   is_multi_region_trail         = true
-  enable_log_file_validation    = true
+  enable_log_file_validation    = true\n  kms_key_id                    = aws_kms_key.log_archive.arn
 
   depends_on = [aws_s3_bucket_policy.allow_cloudtrail]
 }
