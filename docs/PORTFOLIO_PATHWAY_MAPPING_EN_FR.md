@@ -1,53 +1,35 @@
-# Portfolio Pathway Mapping / Cartographie des parcours
+# lab2-multiframework-cloud-landing-zone — Dual-door pathway application / Application aux parcours des deux portes
 
-## Status / Statut
+**Professional identity / Identité professionnelle:** A primary; B supporting.
 
-**Planned portfolio enhancement / Amélioration prévue du portfolio.** This document maps the intended use of this repository. It does not claim that all listed deliverables have already been produced or validated.
+## Scope / Périmètre
 
-Ce document cartographie les usages professionnels et académiques visés pour ce laboratoire. Il ne prétend pas que tous les livrables mentionnés ont déjà été réalisés ou validés.
+Cloud landing-zone architecture, infrastructure-as-code, identity, network segmentation, logging, policy guardrails, operational cost and resilience trade-offs.
 
-## Identity / Identité
+## Five pathways / Cinq parcours
 
-- **Primary door / Porte principale:** A
-- **Secondary contribution / Contribution secondaire:** A supporting
-- **Scope / Périmètre:** Reproducible cloud architecture, infrastructure-as-code guardrails, identity, network, logging, security and cost trade-offs.
-
-## Five application pathways / Cinq parcours d'application
-
-| Pathway / Parcours | Intended contribution / Contribution visée | Status / Statut |
+| Pathway | Status | Subject-specific evidence and intended output |
 |---|---|---|
-| Employment / Emploi | cloud/security architecture evidence | Primary / Supporting |
-| Entrepreneurship and consulting / Entrepreneuriat et conseil | authorised cloud baseline review | Planned / Prévu |
-| Doctoral research / Recherche doctorale | governance and assurance of cloud controls | Exploratory / Exploratoire |
-| Institutional and international / Institutionnel et international | cloud governance in multi-entity environments | Supporting / Contribution |
-| Investment and enterprise development / Investissement et développement d'entreprise | cloud operating-cost and investment trade-offs. | Supporting / Contribution |
+| EMP | **Primary** | Cloud/security architecture leadership: target architecture, Terraform design, control mapping, architecture decisions, test results and operational trade-offs. |
+| CONSULT | **Primary** | Scoped cloud landing-zone assessment or design: discovery, guardrail baseline, architecture pack, implementation backlog, cost assumptions and handover. |
+| PHD | **Supporting** | Research direction on governance and assurance of secure cloud adoption in regulated or multi-jurisdiction organisations. |
+| INST | **Supporting** | Secure cloud reference patterns for public institutions and multi-stakeholder programmes, including sovereignty and procurement considerations. |
+| ENTERPRISE | **Supporting** | Cloud operating-cost, resilience, provider concentration, exit and investment trade-offs for growth and international expansion. |
 
-## Evidence and deliverables / Preuves et livrables
+## Implemented or documented evidence / Preuves implémentées ou documentées
 
-The repository should progressively provide:
-- A concise executive case study with problem, scope, approach, decisions, evidence and limitations.
-- Reproducible implementation or a documented analytical method appropriate to the subject.
-- A validation record distinguishing automated tests, simulation, live-context validation and independent review.
-- A consulting use-case definition with scope, assumptions, exclusions, client inputs and deliverables where relevant.
-- A research note only where a defensible research question, sources, methodology and ethics can be established.
-- Institutional or enterprise adaptation notes where relevant.
+Terraform reference architecture, configuration validation, automated tests and documented security controls.
 
-Le dépôt doit progressivement fournir :
-- Une étude de cas exécutive concise présentant le problème, le périmètre, la démarche, les décisions, les preuves et les limites.
-- Une mise en œuvre reproductible ou une méthode d'analyse documentée adaptée au sujet.
-- Un relevé de validation distinguant tests automatisés, simulation, validation en contexte réel et revue indépendante.
-- Une définition de cas d'usage conseil précisant le périmètre, les hypothèses, exclusions, contributions du client et livrables, le cas échéant.
-- Une note de recherche uniquement si une question défendable, des sources, une méthodologie et des considérations éthiques peuvent être établies.
-- Des notes d'adaptation institutionnelle ou entrepreneuriale lorsque pertinentes.
+## Assurance boundaries / Limites d'assurance
 
-## Boundaries / Limites
+No live AWS deployment or control-effectiveness validation is claimed unless separately evidenced. Cloud cost and residency assumptions require current provider and jurisdictional data.
 
-Separate local tests from live cloud deployment and production assurance.
+Portfolio artefacts are not prior client engagements, production deployments, certifications, academic credits or completed empirical research unless separately evidenced. Synthetic fixtures, simulations and desk research must remain labelled.
 
-Portfolio artefacts must not be presented as prior client delivery, production deployment, certification, academic credit or completed empirical research unless independently evidenced. Synthetic data, simulated environments and desk research must be labelled.
+Les artefacts du portfolio ne constituent pas des missions client antérieures, des déploiements en production, des certifications, des crédits académiques ou des recherches empiriques achevées sans preuves distinctes. Les fixtures synthétiques, simulations et recherches documentaires doivent rester identifiées.
 
-Les artefacts du portfolio ne doivent pas être présentés comme des missions client antérieures, des déploiements en production, des certifications, des crédits académiques ou des recherches empiriques achevées sans preuves indépendantes. Les données synthétiques, environnements simulés et recherches documentaires doivent être identifiés comme tels.
+## Governing matrix / Matrice de référence
 
-## Governing specification / Spécification de référence
+See the [Dual-Door Portfolio Pathway Matrix](https://github.com/tr-yann/tr-yann/blob/main/docs/PORTFOLIO_PATHWAY_MATRIX_EN_FR.md) and [Master Specification](https://github.com/tr-yann/tr-yann/blob/main/docs/PORTFOLIO_MASTER_SPEC_EN.md) for shared definitions, MSc IBM alignment, research boundaries and completion gates.
 
-See the [Dual-Track Professional Portfolio Master Specification](https://github.com/tr-yann/tr-yann/blob/main/docs/PORTFOLIO_MASTER_SPEC_EN.md) for the portfolio-wide standards, pathway definitions, research boundaries and completion gates.
+Voir la [matrice des parcours du portfolio à double identité](https://github.com/tr-yann/tr-yann/blob/main/docs/PORTFOLIO_PATHWAY_MATRIX_EN_FR.md) et la [spécification directrice](https://github.com/tr-yann/tr-yann/blob/main/docs/PORTFOLIO_MASTER_SPEC_EN.md) pour les définitions communes, la correspondance MSc IBM, les limites de recherche et les critères de clôture.
